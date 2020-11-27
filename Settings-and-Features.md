@@ -1,0 +1,98 @@
+# Table of content
+1. **[LevelMod Settings](#levelmod-settings-menu)**
+2. **[Host Options](#host-options)**
+3. **[Levels](#levels)**
+4. **[Other Features](#other-features)**
+
+# LevelMod Settings Menu
+![LevelMod](levelmod_settingsmenu.png)
+
+**This contains most of the settings related to the mod**
+* [Game Options](#game-options)
+* [GUI Options](#gui-options)(Currently only changable in ini file)
+* [Graphics Options](#gfx-options)
+* [Control Options](#control-options)
+
+
+## Game Options
+* [251x Patch](#251x-patch)
+* [No BW Manual](#no-bw-manual)
+* [Unlimited Tags](#unlimited-tags)
+* [Tele Stance Fix](#tele_stance-fix)
+* [Ped Props](#ped-props)
+* [Debug Console](#debug-console)
+
+
+### 251x Patch
+**Originally you can only get 251 tricks in 1 combo, however the actual limit of the multiplier is 32767(Maximum 16 bit signed short value).**
+* **Off** = **_Work as original_**
+* **On** = Amount of tricks in 1 combo limited to **32767**
+* Default: **On**
+
+### No BW Manual
+**Sometimes when you spin 180 degree into a manual you will manual backwards, and while this happens you can't turn left or right.**
+* **Off** = **_Work as original_**
+* **On** = You will no longer get **BW Manual**
+* Default: **On**
+
+###  Unlimited Tags
+**Originally you can only get 32 tags in 1 combo in grafitti mode, however the actual limit is 255(Maximum value for unsigned char)**
+* **Off** = **_Work as original_**
+* **On** = Limited to **200** tags
+* Default: **On**
+
+### Tele Stance Fix
+**On PC Version when you use a teleport in **Switch Stance** you will end up in **Regular Stance**, this was fixed on the XBOX version of the game**
+* **Off** = **_Work as original_**
+* **On** = If you enter in **Switch** you will end up in **Switch** and vice versa
+* Default: **On**
+
+### Ped Probs
+**Topggle the ped probs messages(Only applicable in offline mode)**
+* **Off** = Messages **Disabled**
+* **On** = **_Work as original_**
+* Default: **On**
+
+### Debug Console
+**This enables a debug console to write debug info, it also enables debug version of LevelMod which may make your game run slower**
+* **Off** = DebugMode **disabled** _(Recommended for optimal performance)_
+* **On** = DebugMode **enabled** _(Recommended if crashing or other issues)_
+* Default: **Off**
+
+
+## GUI Options
+* [Extra Messages](#extra-messages)
+* [Show HUD](#show-hud)
+* [Player Names](#player-names)
+* [New Net Menu](#new-net-menu)
+* [GrafCounter](#grafcounter)
+
+### Extra Messages
+**Toggle Messages when doing extra tricks**
+* **Off** = **_Work as original_**
+* **On** = Messages **Disabled**
+* Default: **Off**
+
+### Show HUD
+**Toggle HUD(Only part of it)**
+* **Off** = part of hud **invisible**
+* **On** = **_Work as original_**
+* Default: **On**
+
+### Player Names
+**Toggle player names(This is only the nametag over the players)**
+* **Off** = Player Names **invisible**
+* **On** = **_Work as original_**
+* Default: **On**
+
+### GrafCounter
+**Toggle a UI showing number of tags in your combo(Only visible in grafitti mode)**
+* **Off** = Counter **Disabled**
+* **On** = Counter **Enabled**
+* Default: **On**
+
+## GFX Options
+* [Buffering](#buffering)
+* [MSAA Level](#msaa-level)
+* [Texture Filtering](#texture-filtering)
+* [Fix Stuttering](#fix-stuttering)
