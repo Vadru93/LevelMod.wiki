@@ -104,29 +104,29 @@ _For more options see [Tag counter options menu](#tag-counter-options)_
 ### Buffering
 **Changes the backbuffer count**
 * **0** = _**Single buffering**_
-* **1** = Double buffering
-* **2** = Tripple buffering
+* **1** = **Double** buffering
+* **2** = **Tripple** buffering
 * Default: **1**
 
 ### MSAA Level
 **Changes the level of anti aliasing**
 * **0** = _**Disabled**_(_May greatly improve performance_)
 * **1** = **Automatically decide**_(Recommended)_
-* **2** = 2x **AA**
-* **4** = 4x **AA**
-* **8** = 8x **AA**
-* **16** = 16x **AA**
+* **2** = **2x** AA
+* **4** = **4x** AA
+* **8** = **8x** AA
+* **16** = **16x** AA
 * Default: **1**
 
 ### Texture Filtering
 **Toggle texture mipmaps**
-* **Off** = **_Disabled_**_(Try if you have problem with blurry textures or lag issues)_
-* **On** = Enabled _(Recommended for improved visual)_
+* **Off** = **_Mipmaps Disabled_**_(Try if you have problem with blurry textures or lag issues)_
+* **On** = Mipmaps **Enabled** _(Recommended for improved visual)_
 * Default: **On**
 
 ### Fix Stuttering
 **Tries to fix stuttering by changing mainloop timer and enabling vsync**
 * **Off** = **_Work as original_**
-* **On** = Enabled(_Recommended for improved performance and consistent framerate_)
+* **On** = Stuttering **Enabled**(_Recommended for improved performance and consistent framerate_)
 * Default: **On**
 
