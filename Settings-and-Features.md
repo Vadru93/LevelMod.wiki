@@ -9,8 +9,8 @@
 
 **This contains most of the settings related to the mod**
 * [Game Options](#game-options)
-* [GUI Options](#gui-options)(Currently only changable in ini file)
-* [Graphics Options](#gfx-options)
+* [GUI Options](#gui-options)
+* [Graphics Options](#gfx-options)(Currently only changable in ini file)
 * [Control Options](#control-options)
 
 
