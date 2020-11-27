@@ -5,7 +5,7 @@
 4. **[Other Features](#other-features)**
 
 # LevelMod Settings Menu
-![LevelMod](levelmod_settingsmenu.png)
+![LevelMod Settings Menu](https://github.com/Vadru93/LevelMod/blob/master/levelmod_settingsmenu.png)
 
 **This contains most of the settings related to the mod**
 * [Game Options](#game-options)
@@ -90,6 +90,8 @@
 * **Off** = Counter **Disabled**
 * **On** = Counter **Enabled**
 * Default: **On**
+
+_For more options see [Tag counter options menu](#tag-counter-options)_
 
 ## GFX Options
 * [Buffering](#buffering)
