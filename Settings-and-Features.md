@@ -50,7 +50,7 @@ The original(unpatched) option will be shown in _**bold-italic**_
 * Default: **On**
 
 ### Ped Probs
-**Topggle the ped probs messages(Only applicable in offline mode)**
+**Toggle the ped probs messages(Only applicable in offline mode)**
 * **Off** = Messages **Disabled**
 * **On** = **_Work as original_**
 * Default: **On**
