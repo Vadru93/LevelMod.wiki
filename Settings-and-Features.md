@@ -49,8 +49,8 @@ The original(unpatched) option will be shown in _**bold-italic**_
 * **On** = If you enter in **Switch** you will end up in **Switch** and vice versa
 * Default: **On**
 
-### Ped Probs
-**Toggle the ped probs messages(Only applicable in offline mode)**
+### Ped Props
+**Toggle the ped props messages(Only applicable in offline mode)**
 * **Off** = Messages **Disabled**
 * **On** = **_Work as original_**
 * Default: **On**
@@ -85,6 +85,12 @@ The original(unpatched) option will be shown in _**bold-italic**_
 **Toggle player names(This is only the nametag over the players)**
 * **Off** = Player Names **invisible**
 * **On** = **_Work as original_**
+* Default: **On**
+
+### New Net Menu
+**Toggle the new net menu(_accesable online by pressing esc_)**
+* **Off** = _**Work as original**_
+* **On** = New Net Menu **Enabled**
 * Default: **On**
 
 ### GrafCounter
@@ -130,3 +136,7 @@ _For more options see [Tag counter options menu](#tag-counter-options)_
 * **On** = Stuttering **Enabled**(_Recommended for improved performance and consistent framerate_)
 * Default: **On**
 
+
+## Control Options
+* [Air](#air)
+* [Wall](#wall)
