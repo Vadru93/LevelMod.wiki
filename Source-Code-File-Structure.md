@@ -18,7 +18,7 @@
 > - Skater - Core Skater struct
 ## Hook
 > Here you can find bugfixes and other hooking related code
-> bugfixes - some of the bugfixes
+> - bugfixes - some of the bugfixes
 ## Input
 > Here you can find code for xinput and dinput
 > - CXBOXControler - XINPUT struct
