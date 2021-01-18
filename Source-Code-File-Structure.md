@@ -7,7 +7,7 @@
 ## Extension
 >  Here you can find the files needed to write your own extension plugin
 > - Defines - macros
-> . Extension - includes needed files and shows an example script
+> - Extension - includes needed files and shows an example script
 > - Globals - Global variables and functions
 > - Framework - Windows include files
 ## Game
