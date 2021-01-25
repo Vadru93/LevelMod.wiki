@@ -21,10 +21,10 @@
 > - [Bugfixes.h](https://github.com/Vadru93/LevelMod/blob/master/source/Hook/Bugfixes.h)/[Bugfixes.cpp](https://github.com/Vadru93/LevelMod/blob/master/source/Hook/Bugfixes.cpp) - some of the bugfixes
 ## Input
 > Here you can find code for xinput and dinput
-> - [CXBOXControler.h](https://github.com/Vadru93/LevelMod/tree/master/source/Input/CXBOXControler.h)/[CXBOXControler.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Input/CXBOXControler.cpp) - XINPUT struct
+> - [CXBOXController.h](https://github.com/Vadru93/LevelMod/tree/master/source/Input/CXBOXController.h)/[CXBOXController.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Input/CXBOXController.cpp) - XINPUT struct
 > - [KeyState.h](https://github.com/Vadru93/LevelMod/tree/master/source/Input/KeyState.h)/[KeyState.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Input/KeyState.cpp) - Game keystate wrapper code
 ## Math
-> - [Math.h](https://github.com/Vadru93/LevelMod/tree/master/source/Input/_Math.h)/[Math.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Math/Math.cpp) - Math library
+> - [Math.h](https://github.com/Vadru93/LevelMod/tree/master/source/Math/_Math.h)/[Math.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Math/math.cpp) - Math library
 ## Memory
 > Code related to memory
 > - [Memory.h](https://github.com/Vadru93/LevelMod/tree/master/source/Memory/Memory.h)/[Memory.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Memory/Memory.cpp) - in-game mallocx and freex functions
