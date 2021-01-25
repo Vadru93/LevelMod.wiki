@@ -18,7 +18,7 @@
 > - [Skater.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Skater.h)/[Skater.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Skater.cpp) - Core Skater struct
 ## Hook
 > Here you can find bugfixes and other hooking related code
-> - [bugfixes.h](https://github.com/Vadru93/LevelMod/blob/master/source/Hook/bugfixes.h)/[bugfixes.cpp](https://github.com/Vadru93/LevelMod/blob/master/source/Hook/bugfixes.cpp) - some of the bugfixes
+> - [Bugfixes.h](https://github.com/Vadru93/LevelMod/blob/master/source/Hook/Bugfixes.h)/[Bugfixes.cpp](https://github.com/Vadru93/LevelMod/blob/master/source/Hook/Bugfixes.cpp) - some of the bugfixes
 ## Input
 > Here you can find code for xinput and dinput
 > - [CXBOXControler.h](https://github.com/Vadru93/LevelMod/tree/master/source/Input/CXBOXControler.h)/[CXBOXControler.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Input/CXBOXControler.cpp) - XINPUT struct
