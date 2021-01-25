@@ -1,64 +1,64 @@
 ## Source
 >  LevelMod source
-> - Collision - collision flags
-> - Commands - LevelMod commands
-> - Source - Main source file (before LevelMod became open source all source was in this file, so it's kinda messy)
-> - pch - Precompiled header files
+> - [Collision.h](https://github.com/Vadru93/LevelMod/blob/master/source/Collision.h) - collision flags
+> - [Commands.h](https://github.com/Vadru93/LevelMod/blob/master/source/Commands.h) - LevelMod commands
+> - [Source.cpp](https://github.com/Vadru93/LevelMod/blob/master/source/Source.cpp) - Main source file (before LevelMod became open source all source was in this file, so it's kinda messy)
+> - [pch.h](https://github.com/Vadru93/LevelMod/blob/master/source/pch.h)/[pch.cpp](https://github.com/Vadru93/LevelMod/blob/master/source/pch.cpp) - Precompiled header files
 ## Extension
 >  Here you can find the files needed to write your own extension plugin
-> - Defines - macros
-> - Extension - includes needed files and shows an example script
-> - Globals - Global variables and functions
-> - Framework - Windows include files
+> - [Defines.h](https://github.com/Vadru93/LevelMod/tree/master/source/Extension/Defines.h)/[Defines.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Extension/Defines.cpp) - macros and debug print function
+> - [Extension.h](https://github.com/Vadru93/LevelMod/tree/master/source/Extension/Extension.h)/[Extension.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Extension/Extension.cpp) - includes needed files and shows an example script
+> - [Globals.h](https://github.com/Vadru93/LevelMod/tree/master/source/Extension/Globals.h)/[Globals.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Extension/Globals.cpp) - Global variables and functions
+> - [Framework.h](https://github.com/Vadru93/LevelMod/tree/master/source/Extension/Framework.h) - Windows include files
 ## Game
 >  Here you can find dissambled game structures
-> - GameMode - GameMode structure
-> - Observe - Custom Observe Mode code
-> - SkateModule - SkateModule struct
-> - Skater - Core Skater struct
+> - [GameMode.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/GameMode.h)/[GameMode.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Game/GameMode.cpp) - GameMode structure
+> - [Observe.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Observe.h)/[Observe.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Observe.cpp) - Custom Observe Mode code
+> - [SkateModule.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/SkateModule.h) - SkateModule struct
+> - [Skater.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Skater.h)/[Skater.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Skater.cpp) - Core Skater struct
 ## Hook
 > Here you can find bugfixes and other hooking related code
-> - bugfixes - some of the bugfixes
+> - [bugfixes.h](https://github.com/Vadru93/LevelMod/tree/master/source/Hook/bugfixes.h)/[bugfixes.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Hook/bugfixes.cpp) - some of the bugfixes
 ## Input
 > Here you can find code for xinput and dinput
-> - CXBOXControler - XINPUT struct
-> - KeyState - Game keystate wrapper code
+> - [CXBOXControler.h](https://github.com/Vadru93/LevelMod/tree/master/source/Input/CXBOXControler.h)/[CXBOXControler.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Input/CXBOXControler.cpp) - XINPUT struct
+> - [KeyState.h](https://github.com/Vadru93/LevelMod/tree/master/source/Input/KeyState.h)/[KeyState.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Input/KeyState.cpp) - Game keystate wrapper code
 ## Math
-> - Math - Math library
+> - [Math.h](https://github.com/Vadru93/LevelMod/tree/master/source/Input/_Math.h)/[Math.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Math/Math.cpp) - Math library
 ## Memory
 > Code related to memory
-> - Memory - in-game mallocx and freex functions
-> - String - Permanent string heap handler
+> - [Memory.h](https://github.com/Vadru93/LevelMod/tree/master/source/Memory/Memory.h)/[Memory.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Memory/Memory.cpp) - in-game mallocx and freex functions
+> - [String.h](https://github.com/Vadru93/LevelMod/tree/master/source/Memory/String.h)/[String.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Memory/String.cpp) - Permanent string heap handler
 ## Net
 > Here you can find all network related code
-> - HTTPRequest - old http request code
-> - Net - Here you can add your own custom net messages
+> - [HTTPRequest.h](https://github.com/Vadru93/LevelMod/tree/master/source/Net/HTTPRequest.h)/[HTTPRequest.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Net/HTTPRequest.cpp) - old http request code
+> - [Net.h](https://github.com/Vadru93/LevelMod/tree/master/source/Net/Net.h)/[Net.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Net/Net.cpp) - Here you can add your own custom net messages
 ## Objects
 > Here you can find the dissambled game objects
-> - Mesh - Renderable mesh
-> - Model - Movable mesh container
-> - SuperSector Static mesh container
-> - Rail - RailNodes
-## Physics
-> - Here you can find code related to games physics
-> - Physics - new tricks and physics bugfixes
-> - Shatter - new shatter code
+> - [Mesh.h](https://github.com/Vadru93/LevelMod/tree/master/source/Objects/Mesh.h)/[Mesh.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Objects/Mesh.cpp) - Renderable mesh
+> - [Model.h](https://github.com/Vadru93/LevelMod/tree/master/source/Objects/Model.h)/[https://github.com/Vadru93/LevelMod/tree/master/source/Objects/Model.cpp](Model.cpp) - Movable mesh container
+> - [SuperSector.h](https://github.com/Vadru93/LevelMod/tree/master/source/Objects/SuperSector.h)/[SuperSector.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Objects/SuperSector.cpp) - Static mesh container
+> - [Rail.h](https://github.com/Vadru93/LevelMod/tree/master/source/Objects/Rail.h) - RailNodes
+## Physics 
+> Here you can find code related to games physics
+> - [Physics.h](https://github.com/Vadru93/LevelMod/tree/master/source/Physics/Physics.h)/[Physics.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Physics/Physics.cpp) - new tricks and physics bugfixes
+> - [Shatter.h](https://github.com/Vadru93/LevelMod/tree/master/source/Physics/Shatter.h)/[Shatter.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Physics/Shatter.cpp) - new shatter code
 ## Render
 > Here you can find the custom render code
-> - CustomShaders - RenderHook that apply new blendmodes, animations and shader effects
-> - shadow - shadow rendering(currently not finished)
-## Script
+> - [CustomShaders.h](https://github.com/Vadru93/LevelMod/tree/master/source/Render/CustomShaders.h)/[CustomShaders.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Render/CustomShaders.cpp) - RenderHook that apply new blendmodes, animations and shader effects
+> - [shadow.h](https://github.com/Vadru93/LevelMod/tree/master/source/Render/shadow.h) - shadow rendering(currently not finished)
+## Script 
 > Here you can find code related to Neversoft Script engine
-> - Checksum - Generate CRC32, both compile-time and runtime
-> - Node - Script array struct, used in NodeArray and all other scripted arrays
-> - QBKey - QBKeyHeader struct, each QBKey in the scripts will get generate a header at runtime
-> - Script - QB <-> c++
+> - [Checksum.h](https://github.com/Vadru93/LevelMod/tree/master/source/Script/Checksum.h)/[Checksum.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Script/Checksum.cpp) - Generate CRC32, both compile-time and runtime
+> - [Node.h](https://github.com/Vadru93/LevelMod/tree/master/source/Script/Node.h)/[Node.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Script/Node.cpp) - Script array struct, used in NodeArray and all other scripted arrays
+> - [QBKey.h](https://github.com/Vadru93/LevelMod/tree/master/source/Script/QBKey.h) - QBKeyHeader struct, each QBKey in the scripts will get generate a header at runtime
+> - [Script.h](https://github.com/Vadru93/LevelMod/tree/master/source/Script/Script.h)/[Script.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Script/Script.cpp) - QB <-> c++
 ## Settings
 > Here you can find code related to LevelMod.ini settings
-> - IniReader - Read ini files
-> - IniWriter - Write ini files
-> - Settings - All settings that are not applied in scripts are applied here
+> - [IniReader.h](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/IniReader.h)/[IniReader.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/IniReader.cpp) - Read ini files
+> - [IniWriter.h](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/IniWriter.h)/[IniWriter.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/IniWriter.cpp) - Write ini files
+> - [Settings.h](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/Settings.h)/[Settings.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/Settings.cpp) - All settings that are not applied in scripts are applied here
 ## d3d8to9
 > Intercepts d3d8 calls and send them to d3d9
 ## zip
-> zip and unzip and archive
+> zip and unzip archive
