@@ -29,7 +29,7 @@ The original(unpatched) option will be shown in _**bold-italic**_
 **Originally you can only get 251 tricks in 1 combo, however the actual limit of the multiplier is 32767(Maximum 16 bit signed short value).**
 * **Off** = **_Work as original_**
 * **On** = Amount of tricks in 1 combo limited to **32767**
-* Default: **On**
+* Default: **Off**
 
 ### No BW Manual
 **Sometimes when you spin 180 degree into a manual you will manual backwards, and while this happens you can't turn left or right.**
@@ -131,10 +131,12 @@ _For more options see [Tag counter options menu](#tag-counter-options)_
 * Default: **On**
 
 ### Fix Stuttering
-**Tries to fix stuttering by changing mainloop timer and enabling vsync**
-* **Off** = **_Work as original_**
-* **On** = Stuttering **Enabled**(_Recommended for improved performance and consistent framerate_)
-* Default: **On**
+**Tries to fix stuttering by changing mainloop timer**
+* **0** = **_Work as original_**_(not recommended)_
+* **1** = **Exact** - will use timer loop to get exactly 60 fps(_May sometimes drop **slightly** below 60_)
+* **2** = **Hybrid** - will use hybrid between loop and sleep(_May be slow on some hardware, if you go debugmode and see ”use exact” in console then use **Exact** or **Sleep**_)
+* **3** = **Sleep** - will use estimated sleep to get ~63 fps(_may drop to way below 60 if you loose focus in windowed mode, if it’s an issue use **Exact** or **Hybrid**_)
+* Default: **1**
 
 
 ## Control Options
