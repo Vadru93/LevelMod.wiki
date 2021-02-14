@@ -58,6 +58,9 @@
 > - [IniReader.h](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/IniReader.h)/[IniReader.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/IniReader.cpp) - Read ini files
 > - [IniWriter.h](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/IniWriter.h)/[IniWriter.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/IniWriter.cpp) - Write ini files
 > - [Settings.h](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/Settings.h)/[Settings.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Settings/Settings.cpp) - All settings that are not applied in scripts are applied here
+## Timer
+> GameLogic Timer and FPS limit Timer functions
+> - [Timer.h](https://github.com/Vadru93/LevelMod/tree/master/source/Timer/Timer.h)/[Timer.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Timer/Timer.cpp)
 ## d3d8to9
 > Intercepts d3d8 calls and send them to d3d9
 ## zip
