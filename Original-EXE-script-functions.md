@@ -1,17 +1,38 @@
-AbsolutePitchGreaterThan\
-AddMusicTrack\
+| Function | Params | Return type | Example | Description |
+| :- | :- | :- | :- | :- |
+| AbsolutePitchGreaterThan | int | bool | ```IF AbsolutePitchGreaterThan 60``` | Checks if skater absolute pitch is greater than given value. |
+| AddMusicTrack | string | void | ```AddMusicTrack "ambiance\ware"``` | Adds MP3 file to playlist, limited by 25 entries. |
+
 AddSkaterProfile\
 AddSkaterToWorld\
 AdjustBalance\
-AirTimeGreaterThan\
-AirTimeLessThan\
+
+## AirTimeGreaterThan\
+Checks if skater air time is greater than given value.\
+Params: int, accepts second, seconds, possibly frames\
+Returns: bool
+
+## AirTimeLessThan\
+Checks if skater air time is less than given value.\
+Params: int, accepts second, seconds, possibly frames\
+Returns: bool
+
 AllSkatersAreIdle\
 AllowLipNoGrind\
 AllowPause\
 AllowRailTricks\
 AnalyzeHeap\
-AnimEquals\
-AnimFinished\
+
+## AnimEquals
+Checks if current animation equals given name.\
+Params: animation name as symbol, i.e. MaulForceGrab_Init\
+Returns: bool
+
+## AnimFinished
+Checks if current animation is finished. Often used for while not finished loops.\
+Params: none\
+Returns: bool
+
 ApplyChangeGamma\
 ApplyColorToSkaterProfile\
 ApplyMesh\
@@ -196,11 +217,21 @@ GetValueFromVolume\
 GetVersionNumber\
 GoalsEqualTo\
 GoalsGreaterThan\
-GotException\
-GotParam\
+GotException
+
+## GotParam
+Checks if current function was passed a certain param.\
+Params: param name as symbol, i.e. IF GotParam special\
+Returns: bool
+
 GotSpecial\
-GotoPreserveParams\
-GotoRandomScript\
+GotoPreserveParams
+
+## GotoRandomScript
+Jumps to random script from the given array of scripts.\
+Params: array of scripts, i.e. GotoRandomScript [ StandIdle OtherIdle BoardIdle ]\
+Returns: void
+
 HackFlagIsSet\
 Held\
 HeldLongerThan\
