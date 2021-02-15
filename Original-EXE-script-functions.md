@@ -1,38 +1,33 @@
-| Function | Params | Return type | Example | Description |
+| Function | Params | Returns | Example | Description |
 | :- | :- | :- | :- | :- |
 | AbsolutePitchGreaterThan | int | bool | ```IF AbsolutePitchGreaterThan 60``` | Checks if skater absolute pitch is greater than given value. |
 | AddMusicTrack | string | void | ```AddMusicTrack "ambiance\ware"``` | Adds MP3 file to playlist, limited by 25 entries. |
+| AirTimeGreaterThan | int, accepts units after: second, seconds, possibly frames | bool |  ```IF AirTimeGreaterThan 2 seconds``` | Checks if skater air time is greater than given value. |
+| AirTimeLessThan | int, optional units: second, seconds, possibly frames | bool |  ```IF AirTimeLessThan 2 seconds``` | Checks if skater air time is less than given value. |
+| AnimEquals | animation name as symbol| bool | ```IF AnimEquals MaulForceGrab_Init``` | Checks if current animation equals given name. |
+| AnimFinished | none | bool | ```IF AnimFinished``` | Checks if current animation is finished. Often used for while not finished loops. |
+| ForEachIn | array, do = function, params = struct | void | ```ForEachIn master_sfx_list do = LoadSfx params = { <...> }``` | A foreach loop implementation. It loops through all items in the given array and executes do param function passing the given params. |
+| FrameIs | int | bool | ```IF FrameIs 10``` | Checks whether current animation frame equals the given number. |
+| GotParam | param name as symbol | bool | ```IF GotParam special``` | Checks if current function was passed a certain param. |
+| GotoRandomScript | array of scripts | bool | ```GotoRandomScript [ StandIdle OtherIdle BoardIdle ]``` | Jumps to random script from the given array of scripts. |
+| PlayAnim | Anim = symbol, From = int, to = int (from and to params can hold Current and End values), Speed = float, BlendPeriod = float, cycle (forces anim to loop), wobble (forces anim to play to end, then play backwards to start in a loop), backwards (forces anim to play backwards) | void | ```PlayAnim Anim = MelonGrab From = 20 to = End BlendPeriod = 0.3 Speed = 1.4``` | Plays given skater animation with given params. |
+| PlaySound | sound name as symbol, [vol = int], [pitch = int] | void | ```PlaySound TimeoutA Vol = 75 pitch = 110``` | Plays sound. |
+| SkaterSpeedGreaterThan | ? |
+| SkaterSpeedLessThan | ? |
+| SpeedEquals | ? | 
+| SpeedGreaterThan | int | bool | ```IF SpeedGreaterThan 300``` | Checks whether skater speed is greater than given value. |
+| SpeedLessThan | int | bool | ```IF SpeedLessThan 1``` | Checks whether skater speed is less than given value. |
+| Wait | int, optional units: seconds, gameframes, etc, optional fromend | void | ```Wait 1 gameframe``` | Pauses script exectution for given amount of time. (is this correct?) |
+| WaitAnim | int, optional units, optional fromend (wait until there are X frames to end of anim) | void | ```WaitAnim 15 frames fromend``` | Pauses script exection until the animation will reach given frame. |
 
 AddSkaterProfile\
 AddSkaterToWorld\
 AdjustBalance\
-
-## AirTimeGreaterThan\
-Checks if skater air time is greater than given value.\
-Params: int, accepts second, seconds, possibly frames\
-Returns: bool
-
-## AirTimeLessThan\
-Checks if skater air time is less than given value.\
-Params: int, accepts second, seconds, possibly frames\
-Returns: bool
-
 AllSkatersAreIdle\
 AllowLipNoGrind\
 AllowPause\
 AllowRailTricks\
 AnalyzeHeap\
-
-## AnimEquals
-Checks if current animation equals given name.\
-Params: animation name as symbol, i.e. MaulForceGrab_Init\
-Returns: bool
-
-## AnimFinished
-Checks if current animation is finished. Often used for while not finished loops.\
-Params: none\
-Returns: bool
-
 ApplyChangeGamma\
 ApplyColorToSkaterProfile\
 ApplyMesh\
@@ -189,11 +184,9 @@ FlipAfter\
 FlipAndRotate\
 Flipped\
 FollowWaypointPath\
-ForEachIn\
 ForceAutokickOff\
 ForceAutokickOn\
 FormatCard\
-FrameIs\
 FreeServerList\
 FrontEndSetActive\
 FrontEndSetInactive\
@@ -217,21 +210,9 @@ GetValueFromVolume\
 GetVersionNumber\
 GoalsEqualTo\
 GoalsGreaterThan\
-GotException
-
-## GotParam
-Checks if current function was passed a certain param.\
-Params: param name as symbol, i.e. IF GotParam special\
-Returns: bool
-
+GotException\
 GotSpecial\
-GotoPreserveParams
-
-## GotoRandomScript
-Jumps to random script from the given array of scripts.\
-Params: array of scripts, i.e. GotoRandomScript [ StandIdle OtherIdle BoardIdle ]\
-Returns: void
-
+GotoPreserveParams\
 HackFlagIsSet\
 Held\
 HeldLongerThan\
@@ -487,7 +468,6 @@ PitchGreaterThan\
 PitchingBackward\
 PitchingForward\
 PlaceIs\
-PlayAnim\
 PlayBonkSound\
 PlayCessSound\
 PlayJumpSound\
@@ -495,7 +475,6 @@ PlayLandSound\
 PlayMovie\
 PlaySecondaryAnim\
 PlaySkaterCamAnim\
-PlaySound\
 PlayStream\
 PlayTrack\
 PopulateTrickMenus\
@@ -662,8 +641,6 @@ SkaterDebugOn\
 SkaterIsNamed\
 SkaterLastScoreLandedGreaterThan\
 SkaterLastScoreLandedLessThan\
-SkaterSpeedGreaterThan\
-SkaterSpeedLessThan\
 SkaterTotalScoreGreaterThan\
 SkaterTotalScoreLessThan\
 SkatersAreReady\
@@ -678,9 +655,6 @@ SpawnLevelScript\
 SpawnScript\
 SpawnSkaterScript\
 SpawnZones\
-SpeedEquals\
-SpeedGreaterThan\
-SpeedLessThan\
 SpinTapsAreOn\
 SpinTapsOff\
 StartBalanceTrick\
@@ -777,8 +751,6 @@ VibrationIsOn\
 VibrationOff\
 ViewSkaterModel\
 Visible\
-Wait\
-WaitAnim\
 XTriggered\
 YawBetween\
 YawingLeft\
