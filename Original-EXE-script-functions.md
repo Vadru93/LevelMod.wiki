@@ -475,7 +475,8 @@
 | GameTypePrefEquals | ? | ? | ? | ? |
 | GetVersionNumber | ? | ? | ? | ? |
 # Member Functions
-| **Name** | **Params** | **Returns** | **Example** | **Description** |
+| Name | Params | Returns | Example | Description |
+| :- | :- | :- | :- | :- |
 | TestMemberFunction | ? | ? | ? | ? |
 | ReplaceSkinTexture | ? | ? | ? | ? |
 | SetObjectScale | ? | ? | ? | ? |
@@ -550,7 +551,7 @@
 | Obj_EnableScaling | ? | ? | ? | ? |
 | BouncyObj_PlayerCollisionOn | ? | ? | ? | ? |
 # More Info
-| **Name** | **Checksum** | **Address** | **References** |
+| Name | Checksum | Address | References |
 | :- | :- | :- | :- | :- |
 | Wait | 0x82117C1A | 0x00413830 | ? |
 | PrintStruct | 0xBE304E86 | 0x00418180 | ? |
