@@ -2,7 +2,7 @@
 | Name | Params | Returns | Example | Description |
 | :- | :- | :- | :- | :- |
 | Wait | **int** / **float** followed by units: **seconds / second / Frames / frame / gameframes / gameframe / movie** | **true** | `Wait 5 Seconds` | Waits to continue executing the script until a given time is passed. Actually for gameframe it assumes 60 fps, so maybe we should change it to actual gameframe value? |
-| PrintStruct | ? | ? | ? | Prints script information, striped out of the exe |
+| PrintStruct | ? | **true** | ? | Prints script information, striped out of the exe |
 | Printf | **string** | **true** | `printf "Hello World!"` | Prints a string to console, the output will start with **"Script -"** followed by the **string**. Only works in debug mode |
 | SetHackFlag | ? | ? | ? | ? |
 | HackFlagIsSet | ? | ? | ? | ? |
