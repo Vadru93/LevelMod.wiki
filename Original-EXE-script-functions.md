@@ -552,7 +552,7 @@
 | BouncyObj_PlayerCollisionOn | ? | ? | ? | ? |
 # More Info
 | Name | Checksum | Address | References |
-| :- | :- | :- | :- | :- |
+| :- | :- | :- | :- |
 | Wait | 0x82117C1A | 0x00413830 | ? |
 | PrintStruct | 0xBE304E86 | 0x00418180 | ? |
 | Printf | 0x2DE8C60E | 0x00418190 | ? |
