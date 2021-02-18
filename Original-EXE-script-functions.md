@@ -106,7 +106,7 @@
 | DisplayCorrectDeckSet | ? | ? | ? | ? |
 | UpdateCareerInfoMenu | ? | ? | ? | ? |
 | UpdateSliderInfoMenu | ? | ? | ? | ? |
-| GotParam | param name as symbol | **true/false** | IF GotParam special | Checks if current function was passed a certain param. |
+| GotParam | param name as symbol | **true/false** | `IF GotParam special` | Checks if current function was passed a certain param. |
 | LaunchCommand | ? | ? | ? | ? |
 | JumpToScript | ? | ? | ? | ? |
 | GotoPreserveParams | ? | ? | ? | ? |
