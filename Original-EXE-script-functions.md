@@ -1,9 +1,9 @@
 # Functions
 | Name | Params | Returns | Example | Description |
 | :- | :- | :- | :- | :- |
-| Wait | **int** / **float** followed by units: **seconds / second / Frames / frame / gameframes / gameframe / movie** | **true** | `Wait 5 Seconds` | Waits to continue executing the script until a given time is passed. Actually for gameframe it assumes 60 fps, so maybe we should change it to actual gameframe value? |
-| PrintStruct | ? | **true** | ? | Prints script information, striped out of the exe |
-| Printf | **string** | **true** | `printf "Hello World!"` | Prints a string to console, the output will start with **"Script -"** followed by the **string**. Only works in debug mode |
+| Wait | ? | ? | ? | ? |
+| PrintStruct | ? | ? | ? | ? |
+| Printf | ? | ? | ? | ? |
 | SetHackFlag | ? | ? | ? | ? |
 | HackFlagIsSet | ? | ? | ? | ? |
 | SetCurrentSkaterProfile | ? | ? | ? | ? |
@@ -478,78 +478,297 @@
 | Name | Params | Returns | Example | Description |
 | :- | :- | :- | :- | :- |
 | TestMemberFunction | ? | ? | ? | ? |
+| LoadAnim | ? | ? | ? | ? |
+| MergeSkin | ? | ? | ? | ? |
+| ApplyMesh | ? | ? | ? | ? |
 | ReplaceSkinTexture | ? | ? | ? | ? |
+| SetSkaterHSV | ? | ? | ? | ? |
+| ResetScale | ? | ? | ? | ? |
+| ApplyScale | ? | ? | ? | ? |
 | SetObjectScale | ? | ? | ? | ? |
+| PausePhysics | ? | ? | ? | ? |
+| UnPausePhysics | ? | ? | ? | ? |
+| DumpEventBuffer | ? | ? | ? | ? |
 | SwitchOnShadow | ? | ? | ? | ? |
+| SwitchOffShadow | ? | ? | ? | ? |
+| AnimEquals | ? | ? | ? | ? |
+| SetException | ? | ? | ? | ? |
 | ClearException | ? | ? | ? | ? |
+| ClearExceptions | ? | ? | ? | ? |
+| ExceptionTriggered | ? | ? | ? | ? |
+| GotException | ? | ? | ? | ? |
 | SetBalanceTrickParams | ? | ? | ? | ? |
+| PlayAnim | ? | ? | ? | ? |
+| PlaySecondaryAnim | ? | ? | ? | ? |
+| StopSecondaryAnim | ? | ? | ? | ? |
 | BlendPeriodOut | ? | ? | ? | ? |
+| LoopingAnim | ? | ? | ? | ? |
+| AnimFinished | ? | ? | ? | ? |
+| LeftPressed | ? | ? | ? | ? |
 | RightPressed | ? | ? | ? | ? |
+| Jump | ? | ? | ? | ? |
+| Flipped | ? | ? | ? | ? |
+| Crouched | ? | ? | ? | ? |
 | OnGround | ? | ? | ? | ? |
+| InAir | ? | ? | ? | ? |
+| OnWall | ? | ? | ? | ? |
+| OnLip | ? | ? | ? | ? |
 | OnRail | ? | ? | ? | ? |
+| InBail | ? | ? | ? | ? |
+| NotInBail | ? | ? | ? | ? |
+| IsInBail | ? | ? | ? | ? |
 | PlayBonkSound | ? | ? | ? | ? |
+| PlayCessSound | ? | ? | ? | ? |
+| PlayLandSound | ? | ? | ? | ? |
+| PlayJumpSound | ? | ? | ? | ? |
 | SpeedLessThan | ? | ? | ? | ? |
+| SpeedGreaterThan | ? | ? | ? | ? |
+| SpeedEquals | ? | ? | ? | ? |
+| Braking | ? | ? | ? | ? |
 | BrakingOn | ? | ? | ? | ? |
+| BrakingOff | ? | ? | ? | ? |
+| CanKick | ? | ? | ? | ? |
+| CanKickOn | ? | ? | ? | ? |
 | CanKickOff | ? | ? | ? | ? |
+| ForceAutokickOn | ? | ? | ? | ? |
+| ForceAutokickOff | ? | ? | ? | ? |
+| RestoreAutokick | ? | ? | ? | ? |
 | AutoKickIsOff | ? | ? | ? | ? |
+| DoCarPlantBoost | ? | ? | ? | ? |
+| WaitAnim | ? | ? | ? | ? |
+| FrameIs | ? | ? | ? | ? |
 | BashOn | ? | ? | ? | ? |
+| BashOff | ? | ? | ? | ? |
+| SetTrickName | ? | ? | ? | ? |
+| SetTrickScore | ? | ? | ? | ? |
 | Display | ? | ? | ? | ? |
+| EnableDisplayFlip | ? | ? | ? | ? |
+| DisableDisplayFlip | ? | ? | ? | ? |
+| Flip | ? | ? | ? | ? |
 | Rotate | ? | ? | ? | ? |
+| BoardRotate | ? | ? | ? | ? |
+| NoSpin | ? | ? | ? | ? |
+| CanSpin | ? | ? | ? | ? |
 | Move | ? | ? | ? | ? |
+| SetSpeed | ? | ? | ? | ? |
+| OrientToNormal | ? | ? | ? | ? |
+| Held | ? | ? | ? | ? |
 | Released | ? | ? | ? | ? |
+| HeldLongerThan | ? | ? | ? | ? |
+| Debounce | ? | ? | ? | ? |
+| DoNextTrick | ? | ? | ? | ? |
 | ClearTricksFrom | ? | ? | ? | ? |
+| SetQueueTricks | ? | ? | ? | ? |
+| ClearTrickQueue | ? | ? | ? | ? |
+| UseGrindEvents | ? | ? | ? | ? |
 | DoNextManualTrick | ? | ? | ? | ? |
+| SetManualTricks | ? | ? | ? | ? |
+| ClearManualTrick | ? | ? | ? | ? |
+| SetExtraGrindTricks | ? | ? | ? | ? |
 | ClearExtraGrindTrick | ? | ? | ? | ? |
+| AirTimeLessThan | ? | ? | ? | ? |
+| AirTimeGreaterThan | ? | ? | ? | ? |
+| backwards | ? | ? | ? | ? |
 | ClearPanel_Landed | ? | ? | ? | ? |
+| ClearPanel_Bailed | ? | ? | ? | ? |
+| FlipAfter | ? | ? | ? | ? |
+| RotateAfter | ? | ? | ? | ? |
 | BoardRotateAfter | ? | ? | ? | ? |
+| TriggerType | ? | ? | ? | ? |
+| KillSkater | ? | ? | ? | ? |
+| FlipAndRotate | ? | ? | ? | ? |
 | DoBalanceTrick | ? | ? | ? | ? |
+| StopBalanceTrick | ? | ? | ? | ? |
+| SwitchOffBalanceMeter | ? | ? | ? | ? |
+| SwitchOnBalanceMeter | ? | ? | ? | ? |
 | StartBalanceTrick | ? | ? | ? | ? |
+| StateInfoOn | ? | ? | ? | ? |
+| StateInfoOff | ? | ? | ? | ? |
+| SetState | ? | ? | ? | ? |
 | SetExceptionThatPreservesBalanceTrick | ? | ? | ? | ? |
+| ClearEventBuffer | ? | ? | ? | ? |
+| DisablePlayerInput | ? | ? | ? | ? |
+| EnablePlayerInput | ? | ? | ? | ? |
 | StartGap | ? | ? | ? | ? |
+| EndGap | ? | ? | ? | ? |
+| StartGapTrick | ? | ? | ? | ? |
+| CheckGapTricks | ? | ? | ? | ? |
 | ClearGapTricks | ? | ? | ? | ? |
+| GotSpecial | ? | ? | ? | ? |
+| SetRailSound | ? | ? | ? | ? |
+| SetRollingFriction | ? | ? | ? | ? |
 | SetSpecialFriction | ? | ? | ? | ? |
+| InNollie | ? | ? | ? | ? |
+| NollieOn | ? | ? | ? | ? |
+| NollieOff | ? | ? | ? | ? |
 | EndOfRunDone | ? | ? | ? | ? |
+| DuplicateTrigger | ? | ? | ? | ? |
+| SparksOn | ? | ? | ? | ? |
+| SparksOff | ? | ? | ? | ? |
 | IsGrind | ? | ? | ? | ? |
+| Vibrate | ? | ? | ? | ? |
+| DoingTrick | ? | ? | ? | ? |
+| BailOn | ? | ? | ? | ? |
 | BailOff | ? | ? | ? | ? |
+| BailIsOn | ? | ? | ? | ? |
+| RemoveXEvents | ? | ? | ? | ? |
+| YawBetween | ? | ? | ? | ? |
 | PitchGreaterThan | ? | ? | ? | ? |
+| AbsolutePitchGreaterThan | ? | ? | ? | ? |
+| RollGreaterThan | ? | ? | ? | ? |
+| YawingLeft | ? | ? | ? | ? |
 | YawingRight | ? | ? | ? | ? |
+| PitchingForward | ? | ? | ? | ? |
+| PitchingBackward | ? | ? | ? | ? |
+| RollingLeft | ? | ? | ? | ? |
 | RollingRight | ? | ? | ? | ? |
+| SwitchOffAtomic | ? | ? | ? | ? |
+| SwitchOnAtomic | ? | ? | ? | ? |
+| BloodOn | ? | ? | ? | ? |
 | BloodOff | ? | ? | ? | ? |
+| BloodParticlesOn | ? | ? | ? | ? |
+| BloodParticlesOff | ? | ? | ? | ? |
+| TweakTrick | ? | ? | ? | ? |
 | SetGrindTweak | ? | ? | ? | ? |
+| Ledge | ? | ? | ? | ? |
+| BadLedge | ? | ? | ? | ? |
+| SkateInAble | ? | ? | ? | ? |
 | ResetSpin | ? | ? | ? | ? |
+| LastSpinWas | ? | ? | ? | ? |
+| LandedFromVert | ? | ? | ? | ? |
+| SetLandedFromVert | ? | ? | ? | ? |
 | ResetLandedFromVert | ? | ? | ? | ? |
+| AllowLipNoGrind | ? | ? | ? | ? |
+| ClearAllowLipNoGrind | ? | ? | ? | ? |
+| NoRailTricks | ? | ? | ? | ? |
 | AllowRailTricks | ? | ? | ? | ? |
+| SetExtraTricks | ? | ? | ? | ? |
+| KillExtraTricks | ? | ? | ? | ? |
+| TurnToFaceVelocity | ? | ? | ? | ? |
 | OnExceptionRun | ? | ? | ? | ? |
+| SetSkaterCamOverride | ? | ? | ? | ? |
+| ClearSkaterCamOverride | ? | ? | ? | ? |
+| SetExtraPush | ? | ? | ? | ? |
 | ShouldMongo | ? | ? | ? | ? |
+| Inside | ? | ? | ? | ? |
+| SetSlotTrick | ? | ? | ? | ? |
+| ChangeProTricks | ? | ? | ? | ? |
 | TrickOffObject | ? | ? | ? | ? |
+| AdjustBalance | ? | ? | ? | ? |
+| SkaterIsNamed | ? | ? | ? | ? |
+| AddSkaterToWorld | ? | ? | ? | ? |
 | RemoveSkaterFromWorld | ? | ? | ? | ? |
+| Obj_PrintDetails | ? | ? | ? | ? |
+| Obj_ModelEquals | ? | ? | ? | ? |
+| Obj_Flip | ? | ? | ? | ? |
 | Obj_PlayStream | ? | ? | ? | ? |
+| Obj_StopStream | ? | ? | ? | ? |
+| Obj_AttachFrame | ? | ? | ? | ? |
+| FollowWaypointPath | ? | ? | ? | ? |
 | LookAtNode | ? | ? | ? | ? |
+| Obj_WaitForStreamAvailable | ? | ? | ? | ? |
+| Obj_WaitForStreamToStart | ? | ? | ? | ? |
+| Obj_WaitStreamFinished | ? | ? | ? | ? |
 | Obj_ShadowOn | ? | ? | ? | ? |
+| Obj_ShadowOff | ? | ? | ? | ? |
+| RunAnim | ? | ? | ? | ? |
+| CycleAnim | ? | ? | ? | ? |
 | Obj_WaitRotate | ? | ? | ? | ? |
+| Obj_WaitAnimFinished | ? | ? | ? | ? |
+| Obj_WaitMove | ? | ? | ? | ? |
+| Obj_StopMoving | ? | ? | ? | ? |
 | Obj_StopRotating | ? | ? | ? | ? |
+| Obj_StopMovingAndRotating | ? | ? | ? | ? |
+| Obj_PlaySound | ? | ? | ? | ? |
+| Obj_AdjustSound | ? | ? | ? | ? |
 | Obj_StopSound | ? | ? | ? | ? |
+| Obj_SetSound | ? | ? | ? | ? |
+| Obj_Rotate | ? | ? | ? | ? |
+| Obj_RotX | ? | ? | ? | ? |
 | Obj_RotY | ? | ? | ? | ? |
+| Obj_RotZ | ? | ? | ? | ? |
+| Obj_StorePos | ? | ? | ? | ? |
+| Obj_StoreNode | ? | ? | ? | ? |
 | Obj_LookAtNodeStored | ? | ? | ? | ? |
+| Obj_LookAtNodeLinked | ? | ? | ? | ? |
+| Obj_LookAtPosStored | ? | ? | ? | ? |
+| Obj_MoveToPosStored | ? | ? | ? | ? |
 | Obj_RandomPathMode | ? | ? | ? | ? |
+| Obj_FollowPathStored | ? | ? | ? | ? |
+| Obj_LookAtNode | ? | ? | ? | ? |
+| Obj_LookAtPos | ? | ? | ? | ? |
 | Obj_LookAtRelPos | ? | ? | ? | ? |
+| Obj_LookAtObject | ? | ? | ? | ? |
+| Obj_MoveToLink | ? | ? | ? | ? |
+| Obj_MoveToNode | ? | ? | ? | ? |
 | Obj_MoveToPos | ? | ? | ? | ? |
+| Obj_MoveToRelPos | ? | ? | ? | ? |
+| Obj_IsMoving | ? | ? | ? | ? |
+| Obj_IsRotating | ? | ? | ? | ? |
 | Obj_SetConstantHeight | ? | ? | ? | ? |
+| Obj_FollowPath | ? | ? | ? | ? |
+| Obj_FollowPathLinked | ? | ? | ? | ? |
+| Obj_SetPathVelocity | ? | ? | ? | ? |
 | Obj_SetPathAcceleration | ? | ? | ? | ? |
+| Obj_SetPathDeceleration | ? | ? | ? | ? |
+| Obj_SetPathMinStopVel | ? | ? | ? | ? |
+| Obj_StopAlongPath | ? | ? | ? | ? |
 | Obj_StartAlongPath | ? | ? | ? | ? |
+| Obj_SetPathTurnDist | ? | ? | ? | ? |
+| Obj_SetGroundOffset | ? | ? | ? | ? |
+| Obj_PlayAnim | ? | ? | ? | ? |
 | Obj_SetAnimCycleMode | ? | ? | ? | ? |
+| Obj_AnimEquals | ? | ? | ? | ? |
+| Obj_StickToGround | ? | ? | ? | ? |
+| Obj_PathHeading | ? | ? | ? | ? |
 | Obj_AnimComplete | ? | ? | ? | ? |
+| Obj_SetException | ? | ? | ? | ? |
+| Obj_ClearException | ? | ? | ? | ? |
+| Obj_ClearExceptions | ? | ? | ? | ? |
 | Obj_ExceptionTriggered | ? | ? | ? | ? |
+| Obj_GotException | ? | ? | ? | ? |
+| Obj_EnableExceptions | ? | ? | ? | ? |
+| Obj_DisableExceptions | ? | ? | ? | ? |
 | Die | ? | ? | ? | ? |
+| Obj_SetInnerRadius | ? | ? | ? | ? |
+| Obj_SetOuterRadius | ? | ? | ? | ? |
+| Obj_FlagSet | ? | ? | ? | ? |
 | Obj_FlagNotSet | ? | ? | ? | ? |
+| Obj_SetFlag | ? | ? | ? | ? |
+| Obj_ClearFlag | ? | ? | ? | ? |
+| Obj_SpawnScript | ? | ? | ? | ? |
 | Obj_KillSpawnedScript | ? | ? | ? | ? |
+| Obj_SwitchScript | ? | ? | ? | ? |
+| Obj_Visible | ? | ? | ? | ? |
+| Obj_Invisible | ? | ? | ? | ? |
 | Obj_ObjectInRadius | ? | ? | ? | ? |
+| Obj_ObjectNotInRadius | ? | ? | ? | ? |
+| Obj_ObjectInRect | ? | ? | ? | ? |
+| Obj_ObjectNotInRect | ? | ? | ? | ? |
 | Obj_VarSet | ? | ? | ? | ? |
+| Obj_VarPrintf | ? | ? | ? | ? |
+| Obj_VarPrint | ? | ? | ? | ? |
+| Obj_VarInc | ? | ? | ? | ? |
 | Obj_VarDec | ? | ? | ? | ? |
+| Obj_VarAdd | ? | ? | ? | ? |
+| Obj_VarSub | ? | ? | ? | ? |
+| Obj_VarNeg | ? | ? | ? | ? |
 | Obj_VarLE | ? | ? | ? | ? |
+| Obj_VarLT | ? | ? | ? | ? |
+| Obj_VarGE | ? | ? | ? | ? |
+| Obj_VarGT | ? | ? | ? | ? |
 | Obj_VarEQ | ? | ? | ? | ? |
+| Obj_VarNE | ? | ? | ? | ? |
+| Obj_VarAND | ? | ? | ? | ? |
+| Obj_ApplyScaling | ? | ? | ? | ? |
 | Obj_EnableScaling | ? | ? | ? | ? |
+| Obj_DisableScaling | ? | ? | ? | ? |
+| Obj_SetColor | ? | ? | ? | ? |
+| Ped_AvoidSkater | ? | ? | ? | ? |
 | BouncyObj_PlayerCollisionOn | ? | ? | ? | ? |
+| BouncyObj_PlayerCollisionOff | ? | ? | ? | ? |
+| BouncyObj_Go | ? | ? | ? | ? |
+| MoveToRandomRestart | ? | ? | ? | ? |
 # More Info
 | Name | Checksum | Address | References |
 | :- | :- | :- | :- |
@@ -1027,75 +1246,294 @@
 | GameTypePrefEquals | 0x31D1B008 | 0x00425D70 | None |
 | GetVersionNumber | 0x41866721 | 0x00425E10 | [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L411)  |
 | TestMemberFunction | 0x77484949 | ? | None |
+| LoadAnim | 0x89921F5B | ? | [skater_m.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/skater_m.q#L15) bird_a.qb Line 2 crowd_a.qb Line 2 girl_a.qb Line 2 pedestrian_a.qb Line 2 pedfem_a.qb Line 2 skater.qb Line 2 skater_m_bails.qb Line 2 skater_m_basics.qb Line 2 skater_m_flatland.qb Line 2 skater_m_flipgrab.qb Line 2 skater_m_fliptricks.qb Line 2 skater_m_grabtricks.qb Line 2 skater_m_grind.qb Line 2 skater_m_lip.qb Line 2 skater_m_misc.qb Line 2 skater_m_special.qb Line 2 terrorist_a.qb Line 2  |
+| MergeSkin | 0x303892A2 | ? | None |
+| ApplyMesh | 0x590997D8 | ? | iniskater.qb Line 79  |
 | ReplaceSkinTexture | 0x7DC8743D | ? | [buttonscripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/buttonscripts.q#L27) cas.qb Line 6 iniskater.qb Line 11 iniskater_f.qb Line 12 iniskater_team.qb Line 106  |
+| SetSkaterHSV | 0x9B56CAF9 | ? | iniskater.qb Line 7 iniskater_f.qb Line 6  |
+| ResetScale | 0xB9BB6EB8 | ? | scaling.qb Line 2  |
+| ApplyScale | 0x34FC0283 | ? | scaling.qb Line 7  |
 | SetObjectScale | 0xCB2B1B00 | ? | scaling.qb Line 3  |
+| PausePhysics | 0x3522D612 | ? | [buttonscripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/buttonscripts.q#L35) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L42) comp_scripts.qb Line 204 cpf_scripts.qb Line 2564  |
+| UnPausePhysics | 0x595627C | ? | [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L51) comp_scripts.qb Line 162 cpf_scripts.qb Line 2567  |
+| DumpEventBuffer | 0x72C926CA | ? | None |
 | SwitchOnShadow | 0x4F50277C | ? | boardselect.qb Line 74  |
+| SwitchOffShadow | 0xAC0F36D0 | ? | boardselect.qb Line 25  |
+| AnimEquals | 0x1A0F9646 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L898) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L212) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L177) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L390) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L378) grindscripts.qb Line 210 liptricks.qb Line 116  |
+| SetException | 0x901FEFCF | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1093) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L104) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L314) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L8) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L17) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L11) grindscripts.qb Line 140 liptricks.qb Line 48 tutorials.qb Line 756  |
 | ClearException | 0x66D2E9 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1098) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L83) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L18) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L223) grindscripts.qb Line 4  |
+| ClearExceptions | 0x10DA1C88 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L101) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L110) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L312) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L2) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L36) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L93) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L93) comp_scripts.qb Line 187 grindscripts.qb Line 138 liptricks.qb Line 45 tutorials.qb Line 755  |
+| ExceptionTriggered | 0x3BB56717 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L982)  |
+| GotException | 0x7DAE61C8 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1092)  |
 | SetBalanceTrickParams | 0xEA2A9543 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L27)  |
+| PlayAnim | 0xB1E7291 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L819) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L122) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L117) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L360) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L20) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L84) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L159) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L26) boardselect.qb Line 29 goal_scripts.qb Line 1959 grindscripts.qb Line 22 liptricks.qb Line 75 skutils.qb Line 96 tutorials.qb Line 764  |
+| PlaySecondaryAnim | 0x3428CEF3 | ? | None |
+| StopSecondaryAnim | 0xB1A3D393 | ? | None |
 | BlendPeriodOut | 0x68C86AEC | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L842) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L114) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L398) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L134) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L9) grindscripts.qb Line 200 liptricks.qb Line 68  |
+| LoopingAnim | 0x80FDBDF2 | ? | None |
+| AnimFinished | 0x76CC99D5 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L947) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L301) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L630) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L381) skutils.qb Line 72  |
+| LeftPressed | 0x78238598 | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L658) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L375)  |
 | RightPressed | 0x1D604A9D | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L665) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L414)  |
+| Jump | 0x584CF9E9 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1100) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L732) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L337) bdj_scripts.qb Line 3068 girl_a.qb Line 12 pedfem_a.qb Line 12 sk3_pedscripts.qb Line 34  |
+| Flipped | 0xC7A712C | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L20) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L123) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L434) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L303) boardselect.qb Line 36 goal_scripts.qb Line 1938  |
+| Crouched | 0x4ADC6C2A | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L642) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L376) grindscripts.qb Line 65  |
 | OnGround | 0x5EA287F2 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L252) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L899) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L30) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L997) alf_scripts.qb Line 2135 js_scripts.qb Line 588 liptricks.qb Line 181 skutils.qb Line 6 tutorials.qb Line 775  |
+| InAir | 0x3527FC07 | ? | [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L3) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L28) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1412) liptricks.qb Line 188 skutils.qb Line 3  |
+| OnWall | 0xA32C1A15 | ? | skutils.qb Line 9  |
+| OnLip | 0x5CB1FBD8 | ? | skutils.qb Line 12  |
 | OnRail | 0xE9851E62 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L134) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L27) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L77) skutils.qb Line 15  |
+| InBail | 0x6FC5AAE0 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L95) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L47) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L22) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L38) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1096)  |
+| NotInBail | 0xBD4303F4 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L426) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L155) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L3)  |
+| IsInBail | 0xA901A50C | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1415) cpf_scripts.qb Line 3669 tutorials.qb Line 544  |
 | PlayBonkSound | 0x69E457 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L119) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1246) grindscripts.qb Line 198 liptricks.qb Line 58  |
+| PlayCessSound | 0x6F5E9124 | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L107) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L301) tutorials.qb Line 763  |
+| PlayLandSound | 0x2C779F22 | ? | None |
+| PlayJumpSound | 0xE338369 | ? | None |
 | SpeedLessThan | 0xDD468509 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L6) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L908) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L25) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L457) tutorials.qb Line 774  |
+| SpeedGreaterThan | 0xE5DF66D7 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L267) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L371) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L537) tutorials.qb Line 762  |
+| SpeedEquals | 0x7DCC5FB9 | ? | None |
+| Braking | 0x1F8BBD05 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L456)  |
 | BrakingOn | 0x80C81FC8 | ? | None |
+| BrakingOff | 0xF937CCF8 | ? | None |
+| CanKick | 0x2F66333 | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L680) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L470)  |
+| CanKickOn | 0x68BF6C13 | ? | None |
 | CanKickOff | 0xE8DEB0D7 | ? | None |
+| ForceAutokickOn | 0x34DCFC97 | ? | None |
+| ForceAutokickOff | 0x257947E | ? | None |
+| RestoreAutokick | 0x9FCFDFEB | ? | None |
 | AutoKickIsOff | 0x1BAA1D9 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L471)  |
+| DoCarPlantBoost | 0x17846595 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1132)  |
+| WaitAnim | 0x74CF5C94 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L814) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L135) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L374) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L59) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L539) grindscripts.qb Line 75 liptricks.qb Line 166 tutorials.qb Line 765  |
+| FrameIs | 0x922E7D14 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L997) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L206) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L426) grindscripts.qb Line 212 liptricks.qb Line 117  |
 | BashOn | 0xD872002D | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L128)  |
+| BashOff | 0x290F6010 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L66) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L115)  |
+| SetTrickName | 0x4B2EE2BC | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1042) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L394) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L21) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L61) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L163) alf_scripts.qb Line 2131 grindscripts.qb Line 158 liptricks.qb Line 62  |
+| SetTrickScore | 0xCB3A8FD2 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1081) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L395) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L22) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L62) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L164) alf_scripts.qb Line 2132 grindscripts.qb Line 157 liptricks.qb Line 63  |
 | Display | 0xF32E8D5C | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1044) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L396) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L23) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L81) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L165) alf_scripts.qb Line 2133 grindscripts.qb Line 194 liptricks.qb Line 84  |
+| EnableDisplayFlip | 0x721184C7 | ? | liptricks.qb Line 213  |
+| DisableDisplayFlip | 0x4AF3B1F7 | ? | None |
+| Flip | 0x65011BAA | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L72) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L125) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L438) boardselect.qb Line 37 goal_scripts.qb Line 1939 grindscripts.qb Line 197 liptricks.qb Line 70  |
 | Rotate | 0xC876ADF3 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L114) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L96) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L1020) [gspymenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/gspymenu.q#L337) boardselect.qb Line 31 grindscripts.qb Line 15 liptricks.qb Line 212 sk3_pedscripts.qb Line 33  |
+| BoardRotate | 0xE0F3A644 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L64) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L182) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L65) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L906) grindscripts.qb Line 199 liptricks.qb Line 1  |
+| NoSpin | 0x54EF2B79 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L64)  |
+| CanSpin | 0xE2998B9 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L866) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L117)  |
 | Move | 0x10C1C887 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L136) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L43) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L212) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L286) boardselect.qb Line 14 grindscripts.qb Line 12 liptricks.qb Line 172  |
+| SetSpeed | 0x383B939B | ? | [buttonscripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/buttonscripts.q#L7) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L44) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L24) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L83) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L983) comp_scripts.qb Line 195 tutorials.qb Line 806  |
+| OrientToNormal | 0x1D1FD4F0 | ? | grindscripts.qb Line 14  |
+| Held | 0xEDA2772E | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L498) bdj_scripts.qb Line 1325 cjr_scripts.qb Line 1547 goal_scripts.qb Line 76 judges.qb Line 239 liptricks.qb Line 311 records.qb Line 95 skutils.qb Line 59 tutorials.qb Line 216  |
 | Released | 0x4BA9EE9 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L944) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L171) goal_scripts.qb Line 85  |
+| HeldLongerThan | 0x2366469C | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L459)  |
+| Debounce | 0x240CB86F | ? | bdj_scripts.qb Line 1323 goal_scripts.qb Line 80 records.qb Line 103 tutorials.qb Line 209  |
+| DoNextTrick | 0x9D58F25 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L878) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L657) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L177) grindscripts.qb Line 247 liptricks.qb Line 174 skutils.qb Line 80  |
 | ClearTricksFrom | 0xCB30572D | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L800) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L781)  |
+| SetQueueTricks | 0xD8C79BB0 | ? | [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L111) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L331) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L15) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L108) grindscripts.qb Line 6 liptricks.qb Line 47  |
+| ClearTrickQueue | 0x54C33B20 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L421) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L490) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L158) grindscripts.qb Line 70 liptricks.qb Line 46  |
+| UseGrindEvents | 0xD4099D35 | ? | liptricks.qb Line 291  |
 | DoNextManualTrick | 0x788F9A4E | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L379) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L521) liptricks.qb Line 184 skutils.qb Line 82  |
+| SetManualTricks | 0x1FCF080A | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L333) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L16) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L110) grindscripts.qb Line 19  |
+| ClearManualTrick | 0x8E3D3BEC | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1073) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L423) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L488) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L159) grindscripts.qb Line 7 liptricks.qb Line 186  |
+| SetExtraGrindTricks | 0x6BA35AB4 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L109)  |
 | ClearExtraGrindTrick | 0xAB6B8DD9 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L887) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L160) grindscripts.qb Line 162  |
+| AirTimeLessThan | 0xC890A84 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L7) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L365) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L878)  |
+| AirTimeGreaterThan | 0xBBF2B570 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1097) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L793)  |
+| backwards | 0xF8CFD515 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L890) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L3) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L706) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L903) ajc_scripts.qb Line 1144 grindscripts.qb Line 24 jku_scripts.qb Line 359 liptricks.qb Line 158  |
 | ClearPanel_Landed | 0x11CA5C42 | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L487) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L89) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L35) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L748) alf_scripts.qb Line 2140 grindscripts.qb Line 76 liptricks.qb Line 183 tutorials.qb Line 754  |
+| ClearPanel_Bailed | 0xB8045433 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L103) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L55) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L55) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L47) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L152) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1178) tutorials.qb Line 269  |
+| FlipAfter | 0xEBA11B20 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L74) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L178) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L104) grindscripts.qb Line 265 liptricks.qb Line 4  |
+| RotateAfter | 0xACAC1BAD | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L64) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L807) liptricks.qb Line 193  |
 | BoardRotateAfter | 0x63E93F69 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L843) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L532) grindscripts.qb Line 263 liptricks.qb Line 163  |
+| TriggerType | 0x3A717382 | ? | alf_scripts.qb Line 1685 bdj_scripts.qb Line 3232 js_scripts.qb Line 2313  |
+| KillSkater | 0x1B572ABF | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L142)  |
+| FlipAndRotate | 0xD9DE0C65 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L904) grindscripts.qb Line 279  |
 | DoBalanceTrick | 0x7E92670C | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L348) grindscripts.qb Line 186 liptricks.qb Line 73  |
+| StopBalanceTrick | 0xE553A5B8 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L337) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L66) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L28) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L78) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L12) liptricks.qb Line 149 tutorials.qb Line 750  |
+| SwitchOffBalanceMeter | 0x78E669AB | ? | None |
+| SwitchOnBalanceMeter | 0x73727701 | ? | None |
 | StartBalanceTrick | 0x6CC475B7 | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L341) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L17)  |
+| StateInfoOn | 0xAAC6BE87 | ? | tutorials.qb Line 526  |
+| StateInfoOff | 0x1F7E9E58 | ? | None |
+| SetState | 0x948EBF96 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L137) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L46) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L25) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L154) boardselect.qb Line 35 comp_scripts.qb Line 178 grindscripts.qb Line 11 liptricks.qb Line 39 tutorials.qb Line 807  |
 | SetExceptionThatPreservesBalanceTrick | 0xD9814B93 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L20)  |
+| ClearEventBuffer | 0x86928082 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L422) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L489) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L38) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L151) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L258)  |
+| DisablePlayerInput | 0x6E24F5FD | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L102) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L112) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L52) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L26) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L130) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1018) comp_scripts.qb Line 190 tutorials.qb Line 42  |
+| EnablePlayerInput | 0x56C6C0CD | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L425) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L58) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L113) tutorials.qb Line 797  |
 | StartGap | 0x65B9EC39 | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L575) alf_scripts.qb Line 365 bdj_scripts.qb Line 2712 cpf_scripts.qb Line 1549 js_scripts.qb Line 729 skutils.qb Line 180 tutorials.qb Line 568  |
+| EndGap | 0xE5399FB2 | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L578) alf_scripts.qb Line 368 bdj_scripts.qb Line 2714 cjr_scripts.qb Line 378 cpf_scripts.qb Line 1551 js_scripts.qb Line 732 tutorials.qb Line 235  |
+| StartGapTrick | 0xFC4F2009 | ? | ajc_scripts.qb Line 1314 alf_scripts.qb Line 336 bdj_scripts.qb Line 127 cjr_scripts.qb Line 2648 cpf_scripts.qb Line 3844 tutorials.qb Line 587  |
+| CheckGapTricks | 0x42F80E5E | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L638) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L87) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L33) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L746) alf_scripts.qb Line 2138 grindscripts.qb Line 72 liptricks.qb Line 197 tutorials.qb Line 669  |
 | ClearGapTricks | 0x196772B | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L100) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L54) [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L88) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L34) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L150) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L747) alf_scripts.qb Line 2139 grindscripts.qb Line 73 liptricks.qb Line 182 tutorials.qb Line 671  |
+| GotSpecial | 0x5589B902 | ? | None |
+| SetRailSound | 0x947FCCF4 | ? | grindscripts.qb Line 165  |
+| SetRollingFriction | 0x510F983B | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L150) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L113) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L344) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L19) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L41) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L116) comp_scripts.qb Line 202 tutorials.qb Line 759  |
 | SetSpecialFriction | 0x5E8D9B80 | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L628)  |
+| InNollie | 0x1EB61DCE | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L816) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L703) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L566)  |
+| NollieOn | 0x41EB710B | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L318) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L648) grindscripts.qb Line 141  |
+| NollieOff | 0xFB9B7C9C | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L515) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L247) grindscripts.qb Line 63  |
 | EndOfRunDone | 0x4C58771E | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1051) tutorials.qb Line 786  |
+| DuplicateTrigger | 0x4562E4A6 | ? | None |
+| SparksOn | 0xE62F94A2 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1144) goal_scripts.qb Line 1807 grindscripts.qb Line 134  |
+| SparksOff | 0x5436A335 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L98) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L211) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1148) goal_scripts.qb Line 1854 grindscripts.qb Line 136  |
 | IsGrind | 0xED888655 | ? | grindscripts.qb Line 133  |
+| Vibrate | 0xDF8A5F0A | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L138) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L342) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L18) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L251) alf_scripts.qb Line 2636 cpf_scripts.qb Line 3237 grindscripts.qb Line 64 tutorials.qb Line 751  |
+| DoingTrick | 0x58AD903F | ? | [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L107) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L166) alf_scripts.qb Line 2136  |
+| BailOn | 0xE0DF1F0A | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L803) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L524)  |
 | BailOff | 0x8C3D7864 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L876) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L553) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L114) grindscripts.qb Line 128 liptricks.qb Line 43  |
+| BailIsOn | 0xE1D5168 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L244) grindscripts.qb Line 124 liptricks.qb Line 38  |
+| RemoveXEvents | 0x70E934D | ? | None |
+| YawBetween | 0xB992F3CC | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L857)  |
 | PitchGreaterThan | 0xA0551543 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L852)  |
+| AbsolutePitchGreaterThan | 0x5E269B2B | ? | [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L42) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L851)  |
+| RollGreaterThan | 0xD3313E92 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L867)  |
+| YawingLeft | 0xA745C080 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L19)  |
 | YawingRight | 0xC8C4D2F4 | ? | None |
+| PitchingForward | 0xDAEDA59C | ? | None |
+| PitchingBackward | 0x7DD9E92C | ? | None |
+| RollingLeft | 0x7328C9AD | ? | None |
 | RollingRight | 0x8DCFE388 | ? | None |
+| SwitchOffAtomic | 0xE48FD084 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1032) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L528) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L109) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L408) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L13) boardselect.qb Line 17 comp_scripts.qb Line 193 grindscripts.qb Line 178  |
+| SwitchOnAtomic | 0x7D0C128 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1021) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L522) [mainmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/mainmenu.q#L130) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L407) grindscripts.qb Line 177  |
+| BloodOn | 0x7E1AED6E | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L437)  |
 | BloodOff | 0xC67C18D7 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L435)  |
+| BloodParticlesOn | 0x9A14DE8F | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L518) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L413) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L61) liptricks.qb Line 135  |
+| BloodParticlesOff | 0x1195C40A | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L207)  |
+| TweakTrick | 0xBE3E5463 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L496) liptricks.qb Line 115  |
 | SetGrindTweak | 0x71B993B7 | ? | grindscripts.qb Line 167  |
+| Ledge | 0x315D9ED4 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L40)  |
+| BadLedge | 0xBE371B7B | ? | grindscripts.qb Line 303  |
+| SkateInAble | 0x55934543 | ? | grindscripts.qb Line 9  |
 | ResetSpin | 0xE50D471E | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L974)  |
+| LastSpinWas | 0x6C8A1316 | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L615)  |
+| LandedFromVert | 0xF37CE040 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L890)  |
+| SetLandedFromVert | 0x133E1293 | ? | [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L72) grindscripts.qb Line 10 liptricks.qb Line 194  |
 | ResetLandedFromVert | 0xF922431 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L8)  |
+| AllowLipNoGrind | 0xC5B4B390 | ? | liptricks.qb Line 272  |
+| ClearAllowLipNoGrind | 0xB9EEBFF6 | ? | liptricks.qb Line 204  |
+| NoRailTricks | 0xEC681A59 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1353) liptricks.qb Line 175  |
 | AllowRailTricks | 0x65A559A | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L7) grindscripts.qb Line 79 liptricks.qb Line 211  |
+| SetExtraTricks | 0x7627DC71 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L1125) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L573) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L893) grindscripts.qb Line 20 liptricks.qb Line 112  |
+| KillExtraTricks | 0xD5813251 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L802) [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L428) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L313) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L179) grindscripts.qb Line 123 liptricks.qb Line 42  |
+| TurnToFaceVelocity | 0x461E5B92 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L97) [optionsmenu.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/optionsmenu.q#L39) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L205)  |
 | OnExceptionRun | 0x2C0C9E7B | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L330) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L7) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L549) grindscripts.qb Line 5  |
+| SetSkaterCamOverride | 0x3D86E1FE | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1049) comp_scripts.qb Line 203 tutorials.qb Line 785  |
+| ClearSkaterCamOverride | 0x360035A4 | ? | [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L16) tutorials.qb Line 244  |
+| SetExtraPush | 0xE47FF4B5 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L96)  |
 | ShouldMongo | 0x3E8EB713 | ? | [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L126) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L472)  |
+| Inside | 0x45010D4B | ? | ajc_scripts.qb Line 1042 alf_scripts.qb Line 544 js_scripts.qb Line 670 sk3_pedscripts.qb Line 1939  |
+| SetSlotTrick | 0xB42A1230 | ? | protricks.qb Line 136  |
+| ChangeProTricks | 0xABFF7889 | ? | protricks.qb Line 143  |
 | TrickOffObject | 0x36B2BE57 | ? | None |
+| AdjustBalance | 0x7A0DCD4B | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L366) grindscripts.qb Line 173  |
+| SkaterIsNamed | 0x1C5612EE | ? | None |
+| AddSkaterToWorld | 0xC09C1B7 | ? | horse.qb Line 77  |
 | RemoveSkaterFromWorld | 0xBCE85494 | ? | horse.qb Line 74  |
+| Obj_PrintDetails | 0xC2404947 | ? | None |
+| Obj_ModelEquals | 0xCE6F36C1 | ? | None |
+| Obj_Flip | 0x27A98022 | ? | None |
 | Obj_PlayStream | 0xDB05A233 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L48) ajc_scripts.qb Line 308 alf_scripts.qb Line 812 bdj_pedscripts.qb Line 52 bdj_scripts.qb Line 2291 cjr_scripts.qb Line 747 cpf_scripts.qb Line 548 jku_scripts.qb Line 355 sk3_pedscripts.qb Line 219  |
+| Obj_StopStream | 0xA738AEB8 | ? | ajc_scripts.qb Line 402 alf_scripts.qb Line 756 cjr_scripts.qb Line 1051 sk3_pedscripts.qb Line 1282  |
+| Obj_AttachFrame | 0xDBBF069E | ? | [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L410) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L10) liptricks.qb Line 141  |
+| FollowWaypointPath | 0x787C58E4 | ? | None |
 | LookAtNode | 0xBFCF3AA3 | ? | None |
+| Obj_WaitForStreamAvailable | 0xE46DB283 | ? | None |
+| Obj_WaitForStreamToStart | 0x4F6BFC7B | ? | None |
+| Obj_WaitStreamFinished | 0xCA7E7942 | ? | None |
 | Obj_ShadowOn | 0xF272C43A | ? | None |
+| Obj_ShadowOff | 0xAAF6E513 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L213) alf_scripts.qb Line 1571  |
+| RunAnim | 0x22660F9A | ? | None |
+| CycleAnim | 0x1D5206A8 | ? | None |
 | Obj_WaitRotate | 0xBDC4C878 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L135) ajc_scripts.qb Line 483 alf_scripts.qb Line 672 bdj_pedscripts.qb Line 150 bdj_scripts.qb Line 2242 cjr_scripts.qb Line 209 cpf_scripts.qb Line 566 js_scripts.qb Line 825 object.qb Line 65 sk3_pedscripts.qb Line 135  |
+| Obj_WaitAnimFinished | 0xB628A959 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L234) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L504) ajc_scripts.qb Line 303 alf_scripts.qb Line 773 bdj_pedscripts.qb Line 109 bdj_scripts.qb Line 1626 cjr_scripts.qb Line 751 cpf_scripts.qb Line 492 jku_scripts.qb Line 108 object.qb Line 31 sk3_pedscripts.qb Line 137  |
+| Obj_WaitMove | 0xDBFDD02F | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L195) ajc_scripts.qb Line 283 alf_scripts.qb Line 1387 bdj_scripts.qb Line 1615 cjr_scripts.qb Line 207 cpf_scripts.qb Line 573 goal_scripts.qb Line 742 jku_scripts.qb Line 363 object.qb Line 68 sk3_pedscripts.qb Line 1241  |
+| Obj_StopMoving | 0x68E1F022 | ? | None |
 | Obj_StopRotating | 0xDFBE3DB3 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L224) bdj_scripts.qb Line 1727  |
+| Obj_StopMovingAndRotating | 0x939DF7C7 | ? | object.qb Line 61 sk3_pedscripts.qb Line 848  |
+| Obj_PlaySound | 0xAFA20E18 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L33) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L261) ajc_scripts.qb Line 229 alf_scripts.qb Line 716 bdj_pedscripts.qb Line 103 bdj_scripts.qb Line 578 cjr_scripts.qb Line 149 cpf_scripts.qb Line 693 js_scripts.qb Line 248 sk3_pedscripts.qb Line 478  |
+| Obj_AdjustSound | 0x3E5E8023 | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L340) bdj_scripts.qb Line 2174 cpf_scripts.qb Line 2407  |
 | Obj_StopSound | 0x4E4132D6 | ? | ajc_scripts.qb Line 228 alf_scripts.qb Line 1436 bdj_scripts.qb Line 2119 cjr_scripts.qb Line 1632 sk3_pedscripts.qb Line 1562  |
+| Obj_SetSound | 0xE8347171 | ? | None |
+| Obj_Rotate | 0x5CF1B7D4 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L134) ajc_scripts.qb Line 1206 bdj_scripts.qb Line 1665 cpf_scripts.qb Line 2142  |
+| Obj_RotX | 0xB231A9D | ? | ajc_scripts.qb Line 1516 alf_scripts.qb Line 2034 bdj_scripts.qb Line 2474 cjr_scripts.qb Line 208 cpf_scripts.qb Line 2539 goal_scripts.qb Line 922 js_scripts.qb Line 1086  |
 | Obj_RotY | 0x7C242A0B | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L192) ajc_scripts.qb Line 1210 alf_scripts.qb Line 525 bdj_scripts.qb Line 1643 cjr_scripts.qb Line 2547 cpf_scripts.qb Line 2794 goal_scripts.qb Line 737 js_scripts.qb Line 824  |
+| Obj_RotZ | 0xE52D7BB1 | ? | alf_scripts.qb Line 2036 bdj_scripts.qb Line 2158 cjr_scripts.qb Line 2629 cpf_scripts.qb Line 2538 goal_scripts.qb Line 923  |
+| Obj_StorePos | 0x8E52ABEA | ? | object.qb Line 53 sk3_pedscripts.qb Line 840  |
+| Obj_StoreNode | 0xC8CC6820 | ? | object.qb Line 54 sk3_pedscripts.qb Line 841  |
 | Obj_LookAtNodeStored | 0xA5A2D218 | ? | sk3_pedscripts.qb Line 1254  |
+| Obj_LookAtNodeLinked | 0x6419CEFF | ? | ajc_scripts.qb Line 1065 alf_scripts.qb Line 778 bdj_pedscripts.qb Line 156 cpf_scripts.qb Line 1098 sk3_pedscripts.qb Line 133  |
+| Obj_LookAtPosStored | 0xE8D121CB | ? | object.qb Line 64 sk3_pedscripts.qb Line 1232  |
+| Obj_MoveToPosStored | 0x8B669799 | ? | object.qb Line 66 sk3_pedscripts.qb Line 1238  |
 | Obj_RandomPathMode | 0x434EA1FB | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L498) jku_scripts.qb Line 101  |
+| Obj_FollowPathStored | 0xCC19C48A | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L513)  |
+| Obj_LookAtNode | 0x103BD253 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L90) ajc_scripts.qb Line 420 alf_scripts.qb Line 1098 cjr_scripts.qb Line 793 cpf_scripts.qb Line 564 jku_scripts.qb Line 358  |
+| Obj_LookAtPos | 0x74C30242 | ? | None |
 | Obj_LookAtRelPos | 0x33DF698F | ? | cpf_scripts.qb Line 3086  |
+| Obj_LookAtObject | 0x33E04032 | ? | ajc_scripts.qb Line 456 alf_scripts.qb Line 1012 bdj_pedscripts.qb Line 148 cjr_scripts.qb Line 1129 cpf_scripts.qb Line 708 jku_scripts.qb Line 832 js_scripts.qb Line 551 sk3_pedscripts.qb Line 361  |
+| Obj_MoveToLink | 0x3BCAAC3F | ? | alf_scripts.qb Line 2822 bdj_scripts.qb Line 2875 cpf_scripts.qb Line 2577  |
+| Obj_MoveToNode | 0x8819DD8B | ? | [buttonscripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/buttonscripts.q#L24) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L82) ajc_scripts.qb Line 896 alf_scripts.qb Line 1091 bdj_scripts.qb Line 1621 boardselect.qb Line 28 cjr_scripts.qb Line 206 comp_scripts.qb Line 141 cpf_scripts.qb Line 619 goal_scripts.qb Line 1958 jku_scripts.qb Line 360 tutorials.qb Line 251  |
 | Obj_MoveToPos | 0x84EC6600 | ? | None |
+| Obj_MoveToRelPos | 0xEA81A32B | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L194) ajc_scripts.qb Line 1107 alf_scripts.qb Line 705 bdj_scripts.qb Line 1396 cpf_scripts.qb Line 2668 goal_scripts.qb Line 741 sk3_pedscripts.qb Line 1774  |
+| Obj_IsMoving | 0x21ACCF0D | ? | ajc_scripts.qb Line 672 alf_scripts.qb Line 882  |
+| Obj_IsRotating | 0x7BC461AE | ? | None |
 | Obj_SetConstantHeight | 0xAA3CB476 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L59) alf_scripts.qb Line 1381 bdj_scripts.qb Line 1855 cpf_scripts.qb Line 536 sk3_pedscripts.qb Line 127  |
+| Obj_FollowPath | 0xBFB0031D | ? | ajc_scripts.qb Line 281 alf_scripts.qb Line 1100 bdj_scripts.qb Line 2495 cjr_scripts.qb Line 684 cpf_scripts.qb Line 572 sk3_pedscripts.qb Line 148  |
+| Obj_FollowPathLinked | 0xDA2D86D | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L35) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L253) ajc_scripts.qb Line 630 alf_scripts.qb Line 880 bdj_scripts.qb Line 1642 cjr_scripts.qb Line 1076 cpf_scripts.qb Line 1144 jku_scripts.qb Line 93 js_scripts.qb Line 247 sk3_pedscripts.qb Line 150  |
+| Obj_SetPathVelocity | 0xFB603EA9 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L24) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L248) ajc_scripts.qb Line 225 alf_scripts.qb Line 879 bdj_pedscripts.qb Line 8 bdj_scripts.qb Line 1632 cjr_scripts.qb Line 679 cpf_scripts.qb Line 489 jku_scripts.qb Line 92 js_scripts.qb Line 245 sk3_pedscripts.qb Line 130  |
 | Obj_SetPathAcceleration | 0xD6697AD0 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L23) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L254) ajc_scripts.qb Line 280 alf_scripts.qb Line 1711 bdj_scripts.qb Line 1633 cjr_scripts.qb Line 680 cpf_scripts.qb Line 487 jku_scripts.qb Line 94 js_scripts.qb Line 246  |
+| Obj_SetPathDeceleration | 0xA67FC783 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L27) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L255) alf_scripts.qb Line 1712 bdj_scripts.qb Line 1721 cjr_scripts.qb Line 681 cpf_scripts.qb Line 488 jku_scripts.qb Line 95  |
+| Obj_SetPathMinStopVel | 0x2CA63CDF | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L28) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L256) alf_scripts.qb Line 1710 jku_scripts.qb Line 96  |
+| Obj_StopAlongPath | 0xFE71453F | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L38) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L277) ajc_scripts.qb Line 527 alf_scripts.qb Line 907 bdj_pedscripts.qb Line 106 bdj_scripts.qb Line 2952 cjr_scripts.qb Line 1294 cpf_scripts.qb Line 490 jku_scripts.qb Line 111 sk3_pedscripts.qb Line 200  |
 | Obj_StartAlongPath | 0xBD6C6807 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L45) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L284) ajc_scripts.qb Line 1071 alf_scripts.qb Line 926 cpf_scripts.qb Line 496 jku_scripts.qb Line 119 sk3_pedscripts.qb Line 308  |
+| Obj_SetPathTurnDist | 0x76003D82 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L25) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L252) ajc_scripts.qb Line 278 alf_scripts.qb Line 877 bdj_pedscripts.qb Line 5 bdj_scripts.qb Line 2168 cpf_scripts.qb Line 533 js_scripts.qb Line 243 sk3_pedscripts.qb Line 124  |
+| Obj_SetGroundOffset | 0xBF9FFFE5 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L22) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L246) ajc_scripts.qb Line 275 alf_scripts.qb Line 875 bdj_pedscripts.qb Line 3 cpf_scripts.qb Line 531 jku_scripts.qb Line 91 js_scripts.qb Line 241 sk3_pedscripts.qb Line 122  |
+| Obj_PlayAnim | 0x2CB9AD09 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L279) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L505) ajc_scripts.qb Line 302 alf_scripts.qb Line 704 bdj_pedscripts.qb Line 108 bdj_scripts.qb Line 1622 cjr_scripts.qb Line 60 comp_scripts.qb Line 167 cpf_scripts.qb Line 491 jku_scripts.qb Line 99 js_scripts.qb Line 482 object.qb Line 30 sk3_pedscripts.qb Line 134  |
 | Obj_SetAnimCycleMode | 0x58C52F64 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L233) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L503) ajc_scripts.qb Line 1253 alf_scripts.qb Line 1204 bdj_pedscripts.qb Line 151 bdj_scripts.qb Line 2971 cpf_scripts.qb Line 567 jku_scripts.qb Line 107 sk3_pedscripts.qb Line 136  |
+| Obj_AnimEquals | 0xB5FB7EB6 | ? | alf_scripts.qb Line 804  |
+| Obj_StickToGround | 0xC5ECA638 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L21) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L245) ajc_scripts.qb Line 276 alf_scripts.qb Line 876 bdj_pedscripts.qb Line 4 bdj_scripts.qb Line 1634 cjr_scripts.qb Line 682 cpf_scripts.qb Line 532 jku_scripts.qb Line 90 js_scripts.qb Line 242 sk3_pedscripts.qb Line 123  |
+| Obj_PathHeading | 0xD8F4BC32 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L60) ajc_scripts.qb Line 279 alf_scripts.qb Line 878 bdj_pedscripts.qb Line 7 bdj_scripts.qb Line 1635 cjr_scripts.qb Line 683 cpf_scripts.qb Line 534 jku_scripts.qb Line 795 js_scripts.qb Line 244 sk3_pedscripts.qb Line 129  |
 | Obj_AnimComplete | 0x2889C6C9 | ? | ajc_scripts.qb Line 530  |
+| Obj_SetException | 0x2A72CBCC | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L36) ajc_scripts.qb Line 301 alf_scripts.qb Line 712 bdj_pedscripts.qb Line 14 bdj_scripts.qb Line 2756 cjr_scripts.qb Line 39 cpf_scripts.qb Line 537 goal_scripts.qb Line 739 js_scripts.qb Line 447 sk3_pedscripts.qb Line 169 tutorials.qb Line 725  |
+| Obj_ClearException | 0x1748DF96 | ? | sk3_pedscripts.qb Line 1560  |
+| Obj_ClearExceptions | 0xD0775E28 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L217) ajc_scripts.qb Line 299 alf_scripts.qb Line 710 bdj_pedscripts.qb Line 12 bdj_scripts.qb Line 2754 cjr_scripts.qb Line 37 cpf_scripts.qb Line 486 goal_scripts.qb Line 760 js_scripts.qb Line 445 sk3_pedscripts.qb Line 165 tutorials.qb Line 731  |
 | Obj_ExceptionTriggered | 0x88E5C865 | ? | None |
+| Obj_GotException | 0xC7C345CB | ? | None |
+| Obj_EnableExceptions | 0x9159DEA8 | ? | None |
+| Obj_DisableExceptions | 0x4B6D7858 | ? | None |
 | Die | 0xC6870028 | ? | ajc_scripts.qb Line 394 alf_scripts.qb Line 450 bdj_pedscripts.qb Line 188 bdj_scripts.qb Line 1616 cjr_scripts.qb Line 211 cpf_scripts.qb Line 907 goal_scripts.qb Line 735 jku_scripts.qb Line 80 js_scripts.qb Line 232 sk3_pedscripts.qb Line 1919  |
+| Obj_SetInnerRadius | 0x82A0A873 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L218) ajc_scripts.qb Line 300 alf_scripts.qb Line 735 bdj_pedscripts.qb Line 13 bdj_scripts.qb Line 2771 cjr_scripts.qb Line 55 cpf_scripts.qb Line 538 goal_scripts.qb Line 738 js_scripts.qb Line 446 sk3_pedscripts.qb Line 167  |
+| Obj_SetOuterRadius | 0x8CB5D0C0 | ? | ajc_scripts.qb Line 487 alf_scripts.qb Line 711 bdj_pedscripts.qb Line 37 bdj_scripts.qb Line 2755 cjr_scripts.qb Line 38 cpf_scripts.qb Line 699 js_scripts.qb Line 454 sk3_pedscripts.qb Line 168  |
+| Obj_FlagSet | 0x4BABC987 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L86) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L364) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L65) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L296) ajc_scripts.qb Line 344 alf_scripts.qb Line 489 bdj_scripts.qb Line 1380 cpf_scripts.qb Line 393 goal_scripts.qb Line 953 jku_scripts.qb Line 246 js_scripts.qb Line 1098 liptricks.qb Line 67 sk3_pedscripts.qb Line 126 skutils.qb Line 100  |
 | Obj_FlagNotSet | 0x53EBEE03 | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L36) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1166) ajc_scripts.qb Line 290 bdj_scripts.qb Line 3010 jku_scripts.qb Line 249 js_scripts.qb Line 576 sk3_pedscripts.qb Line 132  |
+| Obj_SetFlag | 0xBE563426 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L808) [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L29) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L369) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L6) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L37) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1167) ajc_scripts.qb Line 268 alf_scripts.qb Line 3473 bdj_scripts.qb Line 1368 cpf_scripts.qb Line 718 goal_scripts.qb Line 908 jku_scripts.qb Line 230 js_scripts.qb Line 577 liptricks.qb Line 106 sk3_pedscripts.qb Line 42  |
+| Obj_ClearFlag | 0x6C2B67F9 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L87) [groundtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/groundtricks.q#L372) [looptricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/looptricks.q#L26) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L156) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L37) ajc_scripts.qb Line 271 alf_scripts.qb Line 2115 bdj_scripts.qb Line 1372 cpf_scripts.qb Line 879 grindscripts.qb Line 129 jku_scripts.qb Line 231 liptricks.qb Line 205 sk3_pedscripts.qb Line 75  |
+| Obj_SpawnScript | 0x23A4E5C2 | ? | [bails.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/bails.q#L132) [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L74) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L257) [tricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/tricks.q#L1108) ajc_scripts.qb Line 321 alf_scripts.qb Line 1084 bdj_scripts.qb Line 1422 cpf_scripts.qb Line 2836 jku_scripts.qb Line 450 object.qb Line 63  |
 | Obj_KillSpawnedScript | 0xFBD89CD5 | ? | ajc_scripts.qb Line 1267 bdj_scripts.qb Line 1421 jku_scripts.qb Line 799 object.qb Line 37  |
+| Obj_SwitchScript | 0x714937C7 | ? | ajc_scripts.qb Line 422 cjr_scripts.qb Line 1291 cpf_scripts.qb Line 524 object.qb Line 44 sk3_pedscripts.qb Line 201  |
+| Obj_Visible | 0x20D125D7 | ? | ajc_scripts.qb Line 1518  |
+| Obj_Invisible | 0x3578E5A9 | ? | ajc_scripts.qb Line 1515  |
 | Obj_ObjectInRadius | 0x67660FE5 | ? | ajc_scripts.qb Line 307 alf_scripts.qb Line 527 bdj_scripts.qb Line 2989 cpf_scripts.qb Line 500 jku_scripts.qb Line 801 js_scripts.qb Line 558 object.qb Line 21 sk3_pedscripts.qb Line 1496  |
+| Obj_ObjectNotInRadius | 0xA3EB78E4 | ? | alf_scripts.qb Line 534 jku_scripts.qb Line 812 js_scripts.qb Line 557  |
+| Obj_ObjectInRect | 0x6520B902 | ? | [framework.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/framework.q#L120) [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L275) cpf_scripts.qb Line 1965 jku_scripts.qb Line 845  |
+| Obj_ObjectNotInRect | 0x3B6B66C3 | ? | [sk3_scripts.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/sk3_scripts.q#L397)  |
 | Obj_VarSet | 0x7BF06083 | ? | ajc_scripts.qb Line 561 alf_scripts.qb Line 1033 bdj_scripts.qb Line 3011 cpf_scripts.qb Line 1779 goal_scripts.qb Line 951 sk3_pedscripts.qb Line 288  |
+| Obj_VarPrintf | 0x60DF14D2 | ? | None |
+| Obj_VarPrint | 0x6F9A07F9 | ? | None |
+| Obj_VarInc | 0xA661A29 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L788) ajc_scripts.qb Line 576 alf_scripts.qb Line 1036 bdj_scripts.qb Line 3021 cjr_scripts.qb Line 2402 cpf_scripts.qb Line 1785 goal_scripts.qb Line 969 sk3_pedscripts.qb Line 984  |
 | Obj_VarDec | 0xE14A50B1 | ? | None |
+| Obj_VarAdd | 0x60FE36B8 | ? | None |
+| Obj_VarSub | 0xC5E6C783 | ? | None |
+| Obj_VarNeg | 0xEBB0117E | ? | None |
 | Obj_VarLE | 0x8C112320 | ? | None |
+| Obj_VarLT | 0xE6A103D2 | ? | None |
+| Obj_VarGE | 0x6FE5FAEB | ? | sk3_pedscripts.qb Line 1108  |
+| Obj_VarGT | 0x555DA19 | ? | alf_scripts.qb Line 1037  |
 | Obj_VarEQ | 0x47094C14 | ? | [airtricks.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/airtricks.q#L789) ajc_scripts.qb Line 567 alf_scripts.qb Line 1031 bdj_scripts.qb Line 3023 cjr_scripts.qb Line 2403 cpf_scripts.qb Line 1786 goal_scripts.qb Line 1016  |
+| Obj_VarNE | 0xBE2741A2 | ? | None |
+| Obj_VarAND | 0x9A11DE32 | ? | None |
+| Obj_ApplyScaling | 0x657FF1ED | ? | ajc_scripts.qb Line 292 alf_scripts.qb Line 1007 bdj_scripts.qb Line 1576 cjr_scripts.qb Line 1715 cpf_scripts.qb Line 1208 jku_scripts.qb Line 714 sk3_pedscripts.qb Line 1060  |
 | Obj_EnableScaling | 0x347FF11B | ? | ajc_scripts.qb Line 294  |
+| Obj_DisableScaling | 0xF951AA64 | ? | None |
+| Obj_SetColor | 0x76ECFA1C | ? | alf_scripts.qb Line 2291  |
+| Ped_AvoidSkater | 0xEA96755A | ? | object.qb Line 58 sk3_pedscripts.qb Line 985  |
 | BouncyObj_PlayerCollisionOn | 0xF9055D81 | ? | None |
+| BouncyObj_PlayerCollisionOff | 0xF64EF88E | ? | None |
+| BouncyObj_Go | 0xFEA0E952 | ? | bdj_scripts.qb Line 1831  |
+| MoveToRandomRestart | 0xBF450BAB | ? | [netmessages.q](https://github.com/Vadru93/LevelMod/blob/master/LevelMod/Data/Scripts/LevelMod/netmessages.q#L56)  |
