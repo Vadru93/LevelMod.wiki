@@ -1,9 +1,9 @@
 # Functions
 | Name | Params | Returns | Example | Description |
 | :- | :- | :- | :- | :- |
-| Wait | ? | ? | ? | ? |
-| PrintStruct | ? | ? | ? | ? |
-| Printf | ? | ? | ? | ? |
+| Wait | **int** / **float** followed by units: **seconds / second / Frames / frame / gameframes / gameframe / movie** | **true** | `Wait 5 Seconds` | Waits to continue executing the script until a given time is passed. Actually for gameframe it assumes 60 fps, so maybe we should change it to actual gameframe value? |
+| PrintStruct | ? | **true** | ? | Prints script information, striped out of the exe |
+| Printf | **string** | **true** | `printf "Hello World!"` | Prints a string to console, the output will start with **"Script -"** followed by the **string**. Only works in debug mode |
 | SetHackFlag | ? | ? | ? | ? |
 | HackFlagIsSet | ? | ? | ? | ? |
 | SetCurrentSkaterProfile | ? | ? | ? | ? |
@@ -96,7 +96,7 @@
 | CreateDialogBox | ? | ? | ? | ? |
 | SaveToMemoryCard | ? | ? | ? | ? |
 | LoadFromMemoryCard | ? | ? | ? | ? |
-| ForEachIn | ? | ? | ? | ? |
+| ForEachIn | array, do = function, params = struct | ? | `ForEachIn master_sfx_list do = LoadSfx params = { <...> }` | A foreach loop implementation. It loops through all items in the given array and executes do param function passing the given params. |
 | UpdateWheelColor | ? | ? | ? | ? |
 | ApplyChangeGamma | ? | ? | ? | ? |
 | MoveMenu | ? | ? | ? | ? |
@@ -106,11 +106,11 @@
 | DisplayCorrectDeckSet | ? | ? | ? | ? |
 | UpdateCareerInfoMenu | ? | ? | ? | ? |
 | UpdateSliderInfoMenu | ? | ? | ? | ? |
-| GotParam | ? | ? | ? | ? |
+| GotParam | param name as symbol | **true/false** | IF GotParam special | Checks if current function was passed a certain param. |
 | LaunchCommand | ? | ? | ? | ? |
 | JumpToScript | ? | ? | ? | ? |
 | GotoPreserveParams | ? | ? | ? | ? |
-| GotoRandomScript | ? | ? | ? | ? |
+| GotoRandomScript | array of scripts | ? | `GotoRandomScript [ StandIdle OtherIdle BoardIdle ]` | Jumps to random script from the given array of scripts. |
 | PreloadModel | ? | ? | ? | ? |
 | LaunchPanelMessage | ? | ? | ? | ? |
 | LaunchLocalPanelMessage | ? | ? | ? | ? |
@@ -134,7 +134,7 @@
 | ReplayModeEquals | ? | ? | ? | ? |
 | LoadCorrectSkaterForReplay | ? | ? | ? | ? |
 | LoadSound | ? | ? | ? | ? |
-| PlaySound | ? | ? | ? | ? |
+| PlaySound | sound name as symbol, [vol = int], [pitch = int] | ? | `PlaySound TimeoutA Vol = 75 pitch = 110` | Plays sound. |
 | SetSfxReverb | ? | ? | ? | ? |
 | SetSfxVolume | ? | ? | ? | ? |
 | SetSfxDropoff | ? | ? | ? | ? |
@@ -150,7 +150,7 @@
 | LoadMusicHeader | ? | ? | ? | ? |
 | LoadStreamHeader | ? | ? | ? | ? |
 | StreamIsAvailable | ? | ? | ? | ? |
-| AddMusicTrack | ? | ? | ? | ? |
+| AddMusicTrack | **string** | ? | `AddMusicTrack "ambiance\ware"` | Adds MP3 file to playlist, limited by 25 entries. |
 | ClearMusicTrackList | ? | ? | ? | ? |
 | LoadStream | ? | ? | ? | ? |
 | PlayStream | ? | ? | ? | ? |
@@ -491,19 +491,19 @@
 | DumpEventBuffer | ? | ? | ? | ? |
 | SwitchOnShadow | ? | ? | ? | ? |
 | SwitchOffShadow | ? | ? | ? | ? |
-| AnimEquals | ? | ? | ? | ? |
+| AnimEquals | animation name as symbol | **true/false** | `IF AnimEquals MaulForceGrab_Init` | Checks if current animation equals given name. |
 | SetException | ? | ? | ? | ? |
 | ClearException | ? | ? | ? | ? |
 | ClearExceptions | ? | ? | ? | ? |
 | ExceptionTriggered | ? | ? | ? | ? |
 | GotException | ? | ? | ? | ? |
 | SetBalanceTrickParams | ? | ? | ? | ? |
-| PlayAnim | ? | ? | ? | ? |
+| PlayAnim | Anim = symbol, From = int, to = int (from and to params can hold Current and End values), Speed = float, BlendPeriod = float, cycle (forces anim to loop), wobble (forces anim to play to end, then play backwards to start in a loop), backwards (forces anim to play backwards) | ? | `PlayAnim Anim = MelonGrab From = 20 to = End BlendPeriod = 0.3 Speed = 1.4` | Plays given skater animation with given params. |
 | PlaySecondaryAnim | ? | ? | ? | ? |
 | StopSecondaryAnim | ? | ? | ? | ? |
 | BlendPeriodOut | ? | ? | ? | ? |
 | LoopingAnim | ? | ? | ? | ? |
-| AnimFinished | ? | ? | ? | ? |
+| AnimFinished | none | **true/false** | `IF AnimFinished` | Checks if current animation is finished. Often used for while not finished loops. |
 | LeftPressed | ? | ? | ? | ? |
 | RightPressed | ? | ? | ? | ? |
 | Jump | ? | ? | ? | ? |
@@ -536,7 +536,7 @@
 | AutoKickIsOff | ? | ? | ? | ? |
 | DoCarPlantBoost | ? | ? | ? | ? |
 | WaitAnim | ? | ? | ? | ? |
-| FrameIs | ? | ? | ? | ? |
+| FrameIs | **int** | **true/false** | `IF FrameIs 10` | Checks whether current animation frame equals the given number. |
 | BashOn | ? | ? | ? | ? |
 | BashOff | ? | ? | ? | ? |
 | SetTrickName | ? | ? | ? | ? |
@@ -566,8 +566,8 @@
 | ClearManualTrick | ? | ? | ? | ? |
 | SetExtraGrindTricks | ? | ? | ? | ? |
 | ClearExtraGrindTrick | ? | ? | ? | ? |
-| AirTimeLessThan | ? | ? | ? | ? |
-| AirTimeGreaterThan | ? | ? | ? | ? |
+| AirTimeLessThan | **int**, optional units: second, seconds, possibly frames | **true/false** | `IF AirTimeLessThan 2 seconds` | Checks if skater air time is less than given value. |
+| AirTimeGreaterThan | **int**, accepts units after: second, seconds, possibly frames | **true/false** | `IF AirTimeGreaterThan 2 seconds` | Checks if skater air time is greater than given value. |
 | backwards | ? | ? | ? | ? |
 | ClearPanel_Landed | ? | ? | ? | ? |
 | ClearPanel_Bailed | ? | ? | ? | ? |
@@ -614,7 +614,7 @@
 | RemoveXEvents | ? | ? | ? | ? |
 | YawBetween | ? | ? | ? | ? |
 | PitchGreaterThan | ? | ? | ? | ? |
-| AbsolutePitchGreaterThan | ? | ? | ? | ? |
+| AbsolutePitchGreaterThan | **int** | **true/false** | `IF AbsolutePitchGreaterThan 60` | Checks if skater absolute pitch is greater than given value. |
 | RollGreaterThan | ? | ? | ? | ? |
 | YawingLeft | ? | ? | ? | ? |
 | YawingRight | ? | ? | ? | ? |
