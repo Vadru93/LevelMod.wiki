@@ -50,7 +50,7 @@
 > - [shadow.h](https://github.com/Vadru93/LevelMod/tree/master/source/Render/shadow.h) - shadow rendering(currently not finished)
 ## RenderWare
 > Here you can find code related to RenderWare engine
-> - [RenderWare.h](https://github.com/Vadru93/LevelMod/tree/master/source/Render/RenderWare.h) - RenderWare Engine + th3 plugins
+> - [RenderWare.h](https://github.com/Vadru93/LevelMod/tree/master/source/RenderWare/RenderWare.h) - RenderWare Engine + th3 plugins
 ## Script 
 > Here you can find code related to Neversoft Script engine
 > - [Checksum.h](https://github.com/Vadru93/LevelMod/tree/master/source/Script/Checksum.h)/[Checksum.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Script/Checksum.cpp) - Generate CRC32, both compile-time and runtime
