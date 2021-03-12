@@ -16,6 +16,8 @@
 > - [Observe.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Observe.h)/[Observe.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Observe.cpp) - Custom Observe Mode code
 > - [SkateModule.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/SkateModule.h) - SkateModule struct
 > - [Skater.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Skater.h)/[Skater.cpp](https://github.com/Vadru93/LevelMod/tree/master/source/Game/Skater.cpp) - Core Skater struct
+
+> - [FrontEnd.h](https://github.com/Vadru93/LevelMod/tree/master/source/Game/FrontEnd.h) - menus and other GUI related
 ## Hook
 > Here you can find bugfixes and other hooking related code
 > - [Bugfixes.h](https://github.com/Vadru93/LevelMod/blob/master/source/Hook/Bugfixes.h)/[Bugfixes.cpp](https://github.com/Vadru93/LevelMod/blob/master/source/Hook/Bugfixes.cpp) - some of the bugfixes
