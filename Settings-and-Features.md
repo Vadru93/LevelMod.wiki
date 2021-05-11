@@ -12,7 +12,7 @@
 The original(unpatched) option will be shown in _**bold-italic**_
 * [Game Options](#game-options)
 * [GUI Options](#gui-options)
-* [Graphics Options](#gfx-options)(Currently only changable in ini file)
+* [Graphics Options](#gfx-options)
 * [Control Options](#control-options)
 
 
