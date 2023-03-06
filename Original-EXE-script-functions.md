@@ -41,7 +41,7 @@
 | SkaterSpeedGreaterThan | ? | ? | ? | ? |
 | SkaterSpeedLessThan | ? | ? | ? | ? |
 | ToggleAlwaysSpecial | ? | ? | ? | ? |
-| OnReload | ? | ? | ? | ? |
+| OnReload | - | - | - | dummy func |
 | ResetEngine | ? | ? | ? | ? |
 | ResetSkaters | ? | ? | ? | ? |
 | SetVideoMode | ? | ? | ? | ? |
