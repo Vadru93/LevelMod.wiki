@@ -1,14 +1,15 @@
 Welcome to the LevelMod wiki!
 
-## Codestyle guidelines
+## Complete list of features and settings
+* [[Settings and Features]]
+
+## Source Code
+* [[LevelMod project structure]]
+* [[Source Code File Structure]]
 * [[Naming conventions]]
 
 ## QScript reference
 * [[Original EXE script functions]]
 * [[Additional LevelMod DLL script functions]]
 
-## Complete list of features and settings
-* [[Settings and Features]]
-
-## Source Code
-* [[Source Code File Structure]]
+_For additional support please join our [LegacyThps Discord server](https://discord.gg/vTWucHS)._
