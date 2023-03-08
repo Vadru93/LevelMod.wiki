@@ -12,7 +12,7 @@
 The original (unpatched) option will be shown in _**bold-italic**_
 * [[Settings and Features\Game Options]]
 * [GUI Options](#gui-options)
-* [Graphics Options](#gfx-options)
+* [[Settings and Features\Graphics Options]]
 * [Control Options](#control-options)
 
 ### Debug Console
