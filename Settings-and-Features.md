@@ -61,50 +61,6 @@ The original (unpatched) option will be shown in _**bold-italic**_
 
 _For more options see [Tag counter options menu](#tag-counter-options)_
 
-## GFX Options
-* [Buffering](#buffering)
-* [MSAA Level](#msaa-level)
-* [Texture Filtering](#texture-filtering)
-* [Fix Stuttering](#fix-stuttering)
-
-### Buffering
-**Changes the backbuffer count**
-* **0** = _**Single buffering**_
-* **1** = **Double** buffering
-* **2** = **Tripple** buffering
-* Default: **1**
-
-### MSAA Level
-**Changes the level of anti aliasing**
-* **0** = _**Disabled**_(_May greatly improve performance_)
-* **1** = **Automatically decide**_(Recommended)_
-* **2** = **2x** AA
-* **4** = **4x** AA
-* **8** = **8x** AA
-* **16** = **16x** AA
-* Default: **1**
-
-### Texture Filtering
-**Toggle texture mipmaps**
-* **Off** = **_Mipmaps Disabled_**_(Try if you have problem with blurry textures or lag issues)_
-* **On** = Mipmaps **Enabled** _(Recommended for improved visual)_
-* Default: **On**
-
-### Enable VSync
-**sync rendering to your screens refresh rate**
-* **On** = VSync **Enabled**_(Recommended if you see tearing or are using **Sleep** method in **Fix Stuttering**)_
-* **Off** = _**VSync disabled**_
-* Default: **Off**
-
-### Fix Stuttering
-**Tries to fix stuttering by changing mainloop timer**
-* **0** = **_Work as original_**_(not recommended)_
-* **1** = **Exact** - will use timer loop to get exactly 60 fps(_May sometimes drop **slightly** below 60_)
-* **2** = **Hybrid** - will use hybrid between loop and sleep(_May be slow on some hardware, if you go debugmode and see ”use exact” in console then use **Exact** or **Sleep**_)
-* **3** = **Sleep** - will use estimated sleep to get ~63 fps(_may drop to way below 60 if you loose focus in windowed mode, if it’s an issue use **Exact** or **Hybrid**, it’s highly recommended to enable **VSync** if using this method_)
-* Default: **1**
-
-
 ## Control Options
 * [Air](#air)
 * [Wall](#wall)
