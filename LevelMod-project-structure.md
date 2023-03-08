@@ -12,7 +12,7 @@ Unlike previous standalone releases, Github version includes many gameplay featu
 ## d3d8.dll
 The project produces a dynamic link library written in C++ and developed in Visual Studio 2022. Make sure to install [DirectX SDK](https://www.microsoft.com/en-us/download/details.aspx?id=6812).
 
-The foundation of this DLL is [d3d8to9](https://github.com/crosire/d3d8to9) project, hence it enables DirectX 9.0 rendering routines. It means that tools like ReShade are now fully functional in THPS3.
+It is based on [d3d8to9](https://github.com/crosire/d3d8to9) project, hence it enables DirectX 9.0 rendering routines. It means that tools like ReShade are now fully functional in THPS3.
 
 ## QScripts
 QScripts are stored in ```Data\scripts\LevelMod``` to avoid conflicts with the original scripts. Script source code is provided, but it is compiled by currently unreleased ```QScriptEd``` tool.
