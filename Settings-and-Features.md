@@ -9,51 +9,11 @@
 
 **This contains most of the settings related to the mod**
 
-The original(unpatched) option will be shown in _**bold-italic**_
-* [Game Options](#game-options)
+The original (unpatched) option will be shown in _**bold-italic**_
+* [[Settings and Features\Game Options]]
 * [GUI Options](#gui-options)
 * [Graphics Options](#gfx-options)
 * [Control Options](#control-options)
-
-
-## Game Options
-* [251x Patch](#251x-patch)
-* [No BW Manual](#no-bw-manual)
-* [Unlimited Tags](#unlimited-tags)
-* [Tele Stance Fix](#tele_stance-fix)
-* [Ped Props](#ped-props)
-* [Debug Console](#debug-console)
-
-
-### 251x Patch
-**Originally you can only get 251 tricks in 1 combo, however the actual limit of the multiplier is 32767(Maximum 16 bit signed short value).**
-* **Off** = **_Work as original_**
-* **On** = Amount of tricks in 1 combo limited to **32767**
-* Default: **Off**
-
-### No BW Manual
-**Sometimes when you spin 180 degree into a manual you will manual backwards, and while this happens you can't turn left or right.**
-* **Off** = **_Work as original_**
-* **On** = You will no longer get **BW Manual**
-* Default: **On**
-
-###  Unlimited Tags
-**Originally you can only get 32 tags in 1 combo in grafitti mode, however the actual limit is 255(Maximum value for unsigned char)**
-* **Off** = **_Work as original_**
-* **On** = Limited to **200** tags
-* Default: **On**
-
-### Tele Stance Fix
-**On PC Version when you use a teleport in **Switch Stance** you will end up in **Regular Stance**, this was fixed on the XBOX version of the game**
-* **Off** = **_Work as original_**
-* **On** = If you enter in **Switch** you will end up in **Switch** and vice versa
-* Default: **On**
-
-### Ped Props
-**Toggle the ped props messages(Only applicable in offline mode)**
-* **Off** = Messages **Disabled**
-* **On** = **_Work as original_**
-* Default: **On**
 
 ### Debug Console
 **This enables a debug console to write debug info, it also enables debug version of LevelMod which may make your game run slower**
