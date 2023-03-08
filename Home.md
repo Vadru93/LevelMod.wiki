@@ -2,6 +2,7 @@ Welcome to the LevelMod wiki!
 
 ## Complete list of features and settings
 * [[Settings and Features]]
+* [[List of fixed bugs]]
 
 ## Source Code
 * [[LevelMod project structure]]
