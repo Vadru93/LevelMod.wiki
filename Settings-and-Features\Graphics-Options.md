@@ -12,7 +12,7 @@ Changes the backbuffer count. Disables screen tearing at the cost of input lag. 
 * [1] Double = Two buffers are used
 * [2] Triple = Three screen buffers are used
 
-### MSAA Level
+## MSAA Level
 **Changes the level of anti aliasing**
 * **0** = _**Disabled**_(_May greatly improve performance_)
 * **1** = **Automatically decide**_(Recommended)_
@@ -33,7 +33,7 @@ Toggle texture mipmaps and bilinear filtering, helps to smooth texture flickerin
 * On = Mipmaps enabled, bilinear filtering (Recommended for improved visuals)
 _Requires restart_
 
-### Enable VSync
+## Enable VSync
 **sync rendering to your screens refresh rate**
 * **On** = VSync **Enabled**_(Recommended if you see tearing or are using **Sleep** method in **Fix Stuttering**)_
 * **Off** = _**VSync disabled**_
