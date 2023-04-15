@@ -29,4 +29,4 @@ Engine code improvements:
 * XInput support (XBOX gamepads and such)
 * DirectX 9 backend support (can use shaders, ReShade specifically)
 * Expanded or removed various original engine limits
-* Built-in [OpenSpy (link)](http://beta.openspy.net/en/) patch
+* Built-in online support via [OpenSpy (link)](http://beta.openspy.net/en/)
