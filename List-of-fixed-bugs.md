@@ -3,9 +3,30 @@ Known original game bugs, fixed in LevelMod __(incomplete)__
 * 251x trick string multiplier limit
 * 32 tags limit in graffiti mode
 * Regular stance would not register from Nollie
-* Overlapping net messages
 * Incorrect teleport exit stance
 * Ground snap when dropping off the edge (fixed?)
 * Boneless/Beanplant/Fastplant functions call correct animations
 * Can grind after Kickflip-to-grab combo now
-* Missing font file won't crash the game anymore
+* Can trigger wallride by holding grind button off the rail (th1/2 levels)
+
+Original game annoyances:
+* Overlapping net messages
+* Ped props (can toggle)
+* Extra/special tricks messages (can toggle)
+
+New features and game mechanics:
+* Double tap extra tricks
+* Spine transfer
+* Acid drop
+* Bank drop
+* Wallpant
+* Wallieplant
+* Power slide
+* Dropdown
+
+Engine code improvements:
+* Fixed game loop stutter
+* XInput support (XBOX gamepads and such)
+* DirectX 9 backend support (can use shaders, ReShade specifically)
+* Expanded or removed various original engine limits
+* Built-in [OpenSpy (link)](http://beta.openspy.net/en/) patch
