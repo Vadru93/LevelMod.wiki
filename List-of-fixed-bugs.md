@@ -10,9 +10,10 @@ Known original game bugs, fixed in LevelMod __(incomplete)__
 * Can trigger wallride by holding grind button off the rail (th1/2 levels)
 
 Original game annoyances:
-* Overlapping net messages
-* Ped props (can toggle)
+* Overlapping net messages (known as left side chat in the past)
+* Single player ped props messages (can toggle)
 * Extra/special tricks messages (can toggle)
+* More online times (5 seconds script)
 
 New features and game mechanics:
 * Double tap extra tricks
