@@ -6,6 +6,8 @@
 * [Texture Filtering](#texture-filtering)
 * [Fix Stuttering](#fix-stuttering)
 
+![image](https://user-images.githubusercontent.com/13422696/232232878-0265cfca-8705-4305-9d92-b3243a65bc10.png)
+
 ## Buffering
 Changes the backbuffer count. Disables screen tearing at the cost of input lag. In terms of lag, 3x is better than 2x, but worse than 1x. Read more on Wikipedia: [Multiple buffering](https://en.wikipedia.org/wiki/Multiple_buffering)
 * [0] **Off (default) = One buffer is used**
