@@ -7,6 +7,8 @@
 * [Ped Props](#ped-props)
 * [Debug Console](#debug-console)
 
+![image](https://user-images.githubusercontent.com/13422696/232232579-ba267b3d-49f1-4571-be09-68940fd6fcdc.png)
+
 ## 251x Patch
 Originally you can only get 251 tricks in 1 combo, however, the actual limit of the multiplier is 32767 (maximum 16 bit signed short value).
 * **Off** (default) = Works as original
