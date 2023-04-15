@@ -12,7 +12,6 @@
 The original (unpatched) option will be shown in _**bold-italic**_
 * [[Settings and Features\Game Options]]
 * [[Settings and Features\GUI Options]]
-* [GUI Options](#gui-options)
 * [[Settings and Features\Graphics Options]]
 * [[Settings and Features\Level Options]]
 * [Control Options](#control-options)
