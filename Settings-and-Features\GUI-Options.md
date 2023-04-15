@@ -7,6 +7,8 @@
 * [New Net Menu](#new-net-menu)
 * [GrafCounter](#grafcounter)
 
+![image](https://user-images.githubusercontent.com/13422696/232232628-b97f6c67-8248-4d32-af14-a4e5b360a3f6.png)
+
 ### Extra Messages
 **Toggle Messages when doing extra tricks**
 * **Off** = **_Work as original_**
