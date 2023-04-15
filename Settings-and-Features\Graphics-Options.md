@@ -4,7 +4,9 @@
 * [MSAA Level](#msaa-level)
 * [Windowed](#windowed)
 * [Texture Filtering](#texture-filtering)
-* [Fix Stuttering](#fix-stuttering)
+* [V-Sync](#v-sync)
+* [FPS Lock](#fps-lock)
+* [Stutter fix](#stutter-fix)
 
 ![image](https://user-images.githubusercontent.com/13422696/232232878-0265cfca-8705-4305-9d92-b3243a65bc10.png)
 
@@ -35,7 +37,7 @@ Toggle texture mipmaps and bilinear filtering, helps to smooth texture flickerin
 * On = Mipmaps enabled, bilinear filtering (Recommended for improved visuals)
 _Requires restart_
 
-## Enable VSync
+## V-Sync
 **sync rendering to your screens refresh rate**
 * **On** = VSync **Enabled**_(Recommended if you see tearing or are using **Sleep** method in **Fix Stuttering**)_
 * **Off** = _**VSync disabled**_
@@ -45,7 +47,7 @@ _Requires restart_
 Allows to lock FPS to a custom value.
 * Default: 60
 
-## Fix Stuttering
+## Stutter fix
 The original game uses imprecise time calculations, causing a small stutter every 2 seconds or so. This setting tries to fix stuttering by changing the mainloop timer. Different approaches may have different effect on CPU and gameplay.
 * **0** = **_Work as original_**_(not recommended)_
 * **1** (default) = **Exact** - will use timer loop to get exactly 60 fps(_May sometimes drop **slightly** below 60_)
