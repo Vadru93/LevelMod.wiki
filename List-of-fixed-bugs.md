@@ -25,8 +25,9 @@ New features and game mechanics:
 * Dropdown
 
 Engine code improvements:
-* Fixed game loop stutter
+* Fixed game loop stutters
 * XInput support (XBOX gamepads and such)
 * DirectX 9 backend support (can use shaders, ReShade specifically)
+* Added multiple graphics options, including mipmap generation, filtering, AA, etc.
 * Expanded or removed various original engine limits
 * Built-in online support via [OpenSpy (link)](http://beta.openspy.net/en/)
