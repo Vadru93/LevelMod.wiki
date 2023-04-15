@@ -5,7 +5,7 @@
 4. **[Other Features](#other-features)**
 
 # LevelMod Settings Menu
-![LevelMod Settings Menu](https://github.com/Vadru93/LevelMod/blob/master/levelmod_settingsmenu.png)
+![image](https://user-images.githubusercontent.com/13422696/232232216-4155b5e5-f8d9-4a81-b407-b8f80d0b7f8b.png)
 
 **This contains most of the settings related to the mod**
 
@@ -13,6 +13,7 @@ The original (unpatched) option will be shown in _**bold-italic**_
 * [[Settings and Features\Game Options]]
 * [GUI Options](#gui-options)
 * [[Settings and Features\Graphics Options]]
+* [[Settings and Features\Level Options]]
 * [Control Options](#control-options)
 
 ### Debug Console
