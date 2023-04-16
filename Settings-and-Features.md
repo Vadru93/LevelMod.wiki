@@ -5,7 +5,7 @@
 4. **[Other Features](#other-features)**
 
 # LevelMod Settings Menu
-![image](https://user-images.githubusercontent.com/13422696/232232216-4155b5e5-f8d9-4a81-b407-b8f80d0b7f8b.png)
+![232232216-4155b5e5-f8d9-4a81-b407-b8f80d0b7f8b](https://user-images.githubusercontent.com/13422696/232305459-8f08a62d-2478-4a45-91c0-298729fcc4ec.png)
 
 **This contains most of the settings related to the mod**
 
