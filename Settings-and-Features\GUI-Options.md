@@ -6,7 +6,7 @@
 * [New Net Menu](#new-net-menu)
 * [GrafCounter](#grafcounter)
 
-![image](https://user-images.githubusercontent.com/13422696/232232628-b97f6c67-8248-4d32-af14-a4e5b360a3f6.png)
+![232232628-b97f6c67-8248-4d32-af14-a4e5b360a3f6](https://user-images.githubusercontent.com/13422696/232305643-d5b8b0c6-1e00-474c-98f8-cdc006f21678.png)
 
 ## Extra Messages
 Allows to hide GUI messages that are triggered by extra and special tricks.
