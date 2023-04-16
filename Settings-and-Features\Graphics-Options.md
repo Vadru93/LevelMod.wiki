@@ -8,7 +8,7 @@
 * [FPS Lock](#fps-lock)
 * [Stutter fix](#stutter-fix)
 
-![image](https://user-images.githubusercontent.com/13422696/232232878-0265cfca-8705-4305-9d92-b3243a65bc10.png)
+![232232878-0265cfca-8705-4305-9d92-b3243a65bc10](https://user-images.githubusercontent.com/13422696/232305897-10e69326-8a05-44bf-8f8e-336e23320fc1.png)
 
 ## Buffering
 Changes the backbuffer count. Disables screen tearing at the cost of input lag. In terms of lag, 3x is better than 2x, but worse than 1x. Read more on Wikipedia: [Multiple buffering](https://en.wikipedia.org/wiki/Multiple_buffering)
