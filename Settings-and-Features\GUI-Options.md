@@ -1,6 +1,5 @@
 [[Settings and Features]] > **GUI Options**
 
-## GUI Options
 * [Extra Messages](#extra-messages)
 * [Show HUD](#show-hud)
 * [Player Names](#player-names)
@@ -9,31 +8,31 @@
 
 ![image](https://user-images.githubusercontent.com/13422696/232232628-b97f6c67-8248-4d32-af14-a4e5b360a3f6.png)
 
-### Extra Messages
+## Extra Messages
 Allows to hide GUI messages that are triggered by extra and special tricks.
 * **Off** = **_Works as original_**
 * **On** = Messages **Disabled**
 * Default: **Off**
 
-### Show HUD
+## Show HUD
 **Toggle HUD(Only part of it)**
 * **Off** = part of hud **invisible**
 * **On** = **_Work as original_**
 * Default: **On**
 
-### Player Names
+## Player Names
 **Toggle player names(This is only the nametag over the players)**
 * **Off** = Player Names **invisible**
 * **On** = **_Work as original_**
 * Default: **On**
 
-### New Net Menu
+## New Net Menu
 **Toggle the new net menu(_accesable online by pressing esc_)**
 * **Off** = _**Work as original**_
 * **On** = New Net Menu **Enabled**
 * Default: **On**
 
-### GrafCounter
+## GrafCounter
 **Toggle a UI showing number of tags in your combo(Only visible in grafitti mode)**
 * **Off** = Counter **Disabled**
 * **On** = Counter **Enabled**
