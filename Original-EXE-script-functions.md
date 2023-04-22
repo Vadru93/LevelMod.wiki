@@ -32,14 +32,14 @@
 | SetWorldSize | ? | ? | ? | ? |
 | SetMovementVelocity | ? | ? | ? | ? |
 | SetRotateVelocity | ? | ? | ? | ? |
-| SkaterLastScoreLandedGreaterThan | ? | ? | ? | ? |
-| SkaterLastScoreLandedLessThan | ? | ? | ? | ? |
-| SkaterTotalScoreGreaterThan | ? | ? | ? | ? |
-| SkaterTotalScoreLessThan | ? | ? | ? | ? |
-| SkaterCurrentScorePotGreaterThan | ? | ? | ? | ? |
-| SkaterCurrentScorePotLessThan | ? | ? | ? | ? |
-| SkaterSpeedGreaterThan | ? | ? | ? | ? |
-| SkaterSpeedLessThan | ? | ? | ? | ? |
+| SkaterLastScoreLandedGreaterThan | int/float | true/false | ```IF SkaterLastScoreLandedGreaterThan 1000``` | Score comparison: last landed score > value |
+| SkaterLastScoreLandedLessThan | int/float | true/false | ```IF SkaterLastScoreLandedLessThan 2000``` | Score comparison: last landed score < value |
+| SkaterTotalScoreGreaterThan | int/float | true/false |  ```IF SkaterTotalScoreGreaterThan 5000```  | Score comparison: total score > value |
+| SkaterTotalScoreLessThan | int/float | true/false |  ```IF SkaterTotalScoreLessThan 7000```  | Score comparison: total score < value |
+| SkaterCurrentScorePotGreaterThan | int/float | true/false | ```IF SkaterCurrentScorePotGreaterThan 10000```  | Score comparison: current combo > value |
+| SkaterCurrentScorePotLessThan | int/float  | true/false |  ```IF SkaterCurrentScorePotLessThan 20000```  | Score comparison: current combo < value |
+| SkaterSpeedGreaterThan | int/float  | true/false |  ```IF SkaterSpeedGreaterThan 1.0```  | Skater speed > value |
+| SkaterSpeedLessThan | int/float  | true/false | ```IF SkaterSpeedLessThan 1.0``` | Skater speed < value |
 | ToggleAlwaysSpecial | ? | ? | ? | ? |
 | OnReload | - | - | - | dummy func |
 | ResetEngine | ? | ? | ? | ? |
