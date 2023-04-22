@@ -11,6 +11,7 @@ Welcome to the LevelMod wiki!
 
 ## QScript reference
 * [[Original EXE script functions]]
+* [[Script functions usage]]
 * [[Additional LevelMod DLL script functions]]
 
 _For additional support please join our [LegacyThps Discord server](https://discord.gg/vTWucHS)._
