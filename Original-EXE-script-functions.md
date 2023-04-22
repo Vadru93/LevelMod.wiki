@@ -63,9 +63,9 @@
 | debugrendertest1 | ? | ? | ? | ? |
 | debugrendertest2 | ? | ? | ? | ? |
 | IsZero | ? | ? | ? | ? |
-| IntegerEquals | ? | ? | ? | ? |
-| ChecksumEquals | ```a``` - first checksum, ```b``` - second checksum | true/false | ```IF ChecksumEquals a = first b = second``` | Compares 2 checksums. |
-| StringEquals | ```a``` - first string, ```b``` - second string | true/false | ```IF StringEquals a = "first" b = "second"``` | Calculate string chacksums and compares them. |
+| IntegerEquals | ```a``` - 1st int, ```b``` - 2nd int | true/false | ```IF IntegerEquals a = 1 b = 2``` | Compares 2 integers. |
+| ChecksumEquals | ```a``` - 1st checksum, ```b``` - 2nd checksum | true/false | ```IF ChecksumEquals a = first b = second``` | Compares 2 checksums. |
+| StringEquals | ```a``` - 1st string, ```b``` - 2nd string | true/false | ```IF StringEquals a = "first" b = "second"``` | Calculate string chacksums and compares them. |
 | ArrayContains | ? | ? | ? | ? |
 | KenTest1 | ? | ? | ? | ? |
 | KenTest2 | ? | ? | ? | ? |
