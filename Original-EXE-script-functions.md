@@ -56,12 +56,12 @@
 | ViewSkaterModel | ? | ? | ? | ? |
 | RemoveAllSkaters | ? | ? | ? | ? |
 | Cleanup | ? | ? | ? | ? |
-| debugrendermode | ? | ? | ? | ? |
-| debugtoggletextureupload | ? | ? | ? | ? |
-| debugtoggletexturedraw | ? | ? | ? | ? |
-| debugtogglepointdraw | ? | ? | ? | ? |
-| debugrendertest1 | ? | ? | ? | ? |
-| debugrendertest2 | ? | ? | ? | ? |
+| debugrendermode | - | - | - | Dummied debug func. |
+| debugtoggletextureupload | - | - | - | Dummied debug func. |
+| debugtoggletexturedraw | - | - | - | Dummied debug func. |
+| debugtogglepointdraw | - | - | - | Dummied debug func. |
+| debugrendertest1 | - | - | - | Dummied debug func. |
+| debugrendertest2 | - | - | - | Dummied debug func. |
 | IsZero | ? | ? | ? | ? |
 | IntegerEquals | ```a``` - 1st int, ```b``` - 2nd int | true/false | ```IF IntegerEquals a = 1 b = 2``` | Compares 2 integers. |
 | ChecksumEquals | ```a``` - 1st checksum, ```b``` - 2nd checksum | true/false | ```IF ChecksumEquals a = first b = second``` | Compares 2 checksums. |
