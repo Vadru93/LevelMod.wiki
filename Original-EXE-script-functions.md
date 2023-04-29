@@ -41,7 +41,7 @@
 | SkaterSpeedGreaterThan | int/float  | true/false |  ```IF SkaterSpeedGreaterThan 1.0```  | Skater speed > value |
 | SkaterSpeedLessThan | int/float  | true/false | ```IF SkaterSpeedLessThan 1.0``` | Skater speed < value |
 | ToggleAlwaysSpecial | ? | ? | ? | ? |
-| OnReload | - | - | - | dummy func |
+| OnReload | - | - | - | Dummy func. |
 | ResetEngine | ? | ? | ? | ? |
 | ResetSkaters | ? | ? | ? | ? |
 | SetVideoMode | ? | ? | ? | ? |
@@ -67,8 +67,8 @@
 | ChecksumEquals | ```a``` - 1st checksum, ```b``` - 2nd checksum | true/false | ```IF ChecksumEquals a = first b = second``` | Compares 2 checksums. |
 | StringEquals | ```a``` - 1st string, ```b``` - 2nd string | true/false | ```IF StringEquals a = "first" b = "second"``` | Calculate string chacksums and compares them. |
 | ArrayContains | ? | ? | ? | ? |
-| KenTest1 | ? | ? | ? | ? |
-| KenTest2 | ? | ? | ? | ? |
+| KenTest1 | - | - | - | Dummied debug func. |
+| KenTest2 | - | - | - | Dummied debug func. |
 | CustomSkaterFilenameDefined | ? | ? | ? | ? |
 | GetCustomSkaterFilename | ? | ? | ? | ? |
 | CurrentSkaterIsPro | ? | ? | ? | ? |
@@ -98,7 +98,7 @@
 | LoadFromMemoryCard | ? | ? | ? | ? |
 | ForEachIn | array, do = function, params = struct | ? | `ForEachIn master_sfx_list do = LoadSfx params = { <...> }` | A foreach loop implementation. It loops through all items in the given array and executes do param function passing the given params. |
 | UpdateWheelColor | ? | ? | ? | ? |
-| ApplyChangeGamma | ? | ? | ? | ? |
+| ApplyChangeGamma |  | - | - | - | Dummy func, not implemented in PC port. |
 | MoveMenu | ? | ? | ? | ? |
 | AttemptMenuSelect | ? | ? | ? | ? |
 | MakeMenuZoomOn | ? | ? | ? | ? |
@@ -182,7 +182,7 @@
 | SkaterDebugOff | ? | ? | ? | ? |
 | IfDebugOn | ? | ? | ? | ? |
 | IfDebugOff | ? | ? | ? | ? |
-| CD | ? | ? | ? | ? |
+| CD | - | - | - | Dummied debug func. |
 | NotCD | ? | ? | ? | ? |
 | CasArtist | ? | ? | ? | ? |
 | NotCasArtist | ? | ? | ? | ? |
@@ -195,9 +195,9 @@
 | MakeSkaterGosub | ? | ? | ? | ? |
 | MenuOnScreen | ? | ? | ? | ? |
 | LaunchMenuScreen | ? | ? | ? | ? |
-| SetFrontEndPad | ? | ? | ? | ? |
-| UseBothPadsInFrontEnd | ? | ? | ? | ? |
-| UseOnePadInFrontEnd | ? | ? | ? | ? |
+| SetFrontEndPad | - | - | - | Dummy func. |
+| UseBothPadsInFrontEnd | - | - | - | Dummy func. |
+| UseOnePadInFrontEnd | - | - | - | Dummy func. |
 | ControllerPressed | ? | ? | ? | ? |
 | ControllerDebounce | ? | ? | ? | ? |
 | FrontEndSetActive | ? | ? | ? | ? |
@@ -221,15 +221,15 @@
 | DoFlash | ? | ? | ? | ? |
 | SetCASViewer | ? | ? | ? | ? |
 | InPreFile | ? | ? | ? | ? |
-| LoadPreFile | ? | ? | ? | ? |
-| UnloadPreFile | ? | ? | ? | ? |
+| LoadPreFile | - | - | - | Unused on PC, not implemented. |
+| UnloadPreFile | - | - | - | Unused on PC, not implemented. |
 | StartServer | ? | ? | ? | ? |
 | SpawnCrown | ? | ? | ? | ? |
 | SpawnCTF | ? | ? | ? | ? |
 | SpawnBeachball | ? | ? | ? | ? |
 | SpawnZones | ? | ? | ? | ? |
 | SpawnCompass | ? | ? | ? | ? |
-| FindServers | ? | ? | ? | ? |
+| FindServers | - | - | - | Dummy func. |
 | JoinServer | ? | ? | ? | ? |
 | LeaveServer | ? | ? | ? | ? |
 | SetNetworkMode | ? | ? | ? | ? |
@@ -269,8 +269,8 @@
 | SetUIFromSkaterProfile | ? | ? | ? | ? |
 | SetPreference | ? | ? | ? | ? |
 | SetPreferencesFromUI | ? | ? | ? | ? |
-| MemPushContext | ? | ? | ? | ? |
-| MemPopContext | ? | ? | ? | ? |
+| MemPushContext | - | - | - | Dummy func. Memory management, unused on PC port. |
+| MemPopContext | - | - | - | Dummy func. Memory management, unused on PC port. |
 | LoadAndSetTexDict | ? | ? | ? | ? |
 | LoadTexDictModel | ? | ? | ? | ? |
 | SaveTexDict | ? | ? | ? | ? |
@@ -294,7 +294,7 @@
 | ConnectToInternet | ? | ? | ? | ? |
 | DisconnectFromInternet | ? | ? | ? | ? |
 | InNetGame | ? | ? | ? | ? |
-| DumpScripts | ? | ? | ? | ? |
+| DumpScripts | - | - | - | Dummied debug func. |
 | SetSlomo | ? | ? | ? | ? |
 | SetArenaSize | ? | ? | ? | ? |
 | ToggleNetMetrics | ? | ? | ? | ? |
@@ -314,8 +314,8 @@
 | IsCustomPark | ? | ? | ? | ? |
 | IsUnsavedPark | ? | ? | ? | ? |
 | ObserveNextSkater | ? | ? | ? | ? |
-| PrintMemInfo | ? | ? | ? | ? |
-| AnalyzeHeap | ? | ? | ? | ? |
+| PrintMemInfo | - | - | - | Dummied debug func. |
+| AnalyzeHeap | - | - | - | Dummied debug func. |
 | CareerStartLevel | ? | ? | ? | ? |
 | CareerLevelIs | ? | ? | ? | ? |
 | CareerReset | ? | ? | ? | ? |
@@ -380,7 +380,7 @@
 | StartCompetitionRun | ? | ? | ? | ? |
 | EndCompetitionRun | ? | ? | ? | ? |
 | StartHorse | ? | ? | ? | ? |
-| EndHorse | ? | ? | ? | ? |
+| EndHorse |  | - | - | - | Dummy func. |
 | HorseEnded | ? | ? | ? | ? |
 | HorseStatusEquals | ? | ? | ? | ? |
 | StartHorseRun | ? | ? | ? | ? |
@@ -392,7 +392,7 @@
 | PanelMessagesOnscreen | ? | ? | ? | ? |
 | XTriggered | ? | ? | ? | ? |
 | UsePad | ? | ? | ? | ? |
-| ReplayTest | ? | ? | ? | ? |
+| ReplayTest | - | - | - | Dummied debug func? |
 | CreatePanels | ? | ? | ? | ? |
 | DeletePanel | ? | ? | ? | ? |
 | InMultiplayerGame | ? | ? | ? | ? |
@@ -447,16 +447,16 @@
 | UsingDefaultMasterServers | ? | ? | ? | ? |
 | UsingDHCP | ? | ? | ? | ? |
 | InInternetMode | ? | ? | ? | ? |
-| LoadExecPS2 | ? | ? | ? | ? |
+| LoadExecPS2 | - | - | - | Dummied PS2 func. Intended to load executable from disk to memory. Loads KSPS demo. |
 | GameIsOver | ? | ? | ? | ? |
 | EnteringNetGame | ? | ? | ? | ? |
 | DeviceChosen | ? | ? | ? | ? |
-| TrickOffAllObjects | ? | ? | ? | ? |
-| DumpHeaps | ? | ? | ? | ? |
-| ResetPS2 | ? | ? | ? | ? |
-| ResetHD | ? | ? | ? | ? |
-| PAL | ? | ? | ? | ? |
-| English | ? | ? | ? | ? |
+| TrickOffAllObjects | - | - | - | Dummied debug func? |
+| DumpHeaps | - | - | - | Dummied debug func. |
+| ResetPS2 | - | - | - | Dummied debug func. |
+| ResetHD | - | - | - | Dummied debug func. |
+| PAL | - | - | - | Hardcoded to return false. On consoles changes stuff based on region. |
+| English | - | - | - | Hardcoded to return true. |
 | QuitGame | ? | ? | ? | ? |
 | SetPrimaryControllerName | ? | ? | ? | ? |
 | InitializeControllerMenu | ? | ? | ? | ? |
@@ -474,6 +474,7 @@
 | DeferredLaunchServer | ? | ? | ? | ? |
 | GameTypePrefEquals | ? | ? | ? | ? |
 | GetVersionNumber | ? | ? | ? | ? |
+
 # Member Functions
 | Name | Params | Returns | Example | Description |
 | :- | :- | :- | :- | :- |
