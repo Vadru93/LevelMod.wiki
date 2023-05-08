@@ -483,7 +483,7 @@
 | MergeSkin | ? | ? | ? | ? |
 | ApplyMesh | ? | ? | ? | ? |
 | ReplaceSkinTexture | ```replace``` - original SKN texture, ```with``` - target PNG texture, ```image_dir``` - texture folder | ? | ```ReplaceSkinTexture replace = "CS_NH_F_wht_torso.png" with = "CS_NH_F_bwn_torso.png" image_dir = "textures/skater_m"``` | Replaces model texture from dictionary with a custom PNG image. |
-| SetSkaterHSV | ? | ? | ? | ? |
+| SetSkaterHSV | ```h``` - hue, ```s``` - saturation, ```v``` - value | ? | ```SetSkaterHSV h = 0 s = 0 v = 78``` | Changes skater body model skin tone. |
 | ResetScale | ? | ? | ? | ? |
 | ApplyScale | ? | ? | ? | ? |
 | SetObjectScale | ? | ? | ? | ? |
