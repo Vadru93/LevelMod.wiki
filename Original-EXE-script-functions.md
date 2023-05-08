@@ -482,7 +482,7 @@
 | LoadAnim | ? | ? | ? | ? |
 | MergeSkin | ? | ? | ? | ? |
 | ApplyMesh | ? | ? | ? | ? |
-| ReplaceSkinTexture | ? | ? | ? | ? |
+| ReplaceSkinTexture | ```replace``` - original SKN texture, ```with``` - target PNG texture, ```image_dir``` - texture folder | ? | ```ReplaceSkinTexture replace = "CS_NH_F_wht_torso.png" with = "CS_NH_F_bwn_torso.png" image_dir = "textures/skater_m"``` | Replaces model texture from dictionary with a custom PNG image. |
 | SetSkaterHSV | ? | ? | ? | ? |
 | ResetScale | ? | ? | ? | ? |
 | ApplyScale | ? | ? | ? | ? |
