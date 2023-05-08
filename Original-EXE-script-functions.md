@@ -391,7 +391,7 @@
 | IsCurrentHorseSkater | ? | ? | ? | ? |
 | PanelMessagesOnscreen | ? | ? | ? | ? |
 | XTriggered | ? | ? | ? | ? |
-| UsePad | ? | ? | ? | ? |
+| UsePad | - | - | - | Does nothing, calls empty func. |
 | ReplayTest | - | - | - | Dummied debug func? |
 | CreatePanels | ? | ? | ? | ? |
 | DeletePanel | ? | ? | ? | ? |
