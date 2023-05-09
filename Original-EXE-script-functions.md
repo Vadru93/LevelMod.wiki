@@ -14,8 +14,8 @@
 | DisableSkaterRotation | ? | ? | ? | ? |
 | ResetSkaterRotation | ? | ? | ? | ? |
 | SetSkaterRotationPad | ? | ? | ? | ? |
-| LoadLevelGeometry | ? | ? | ? | ? |
-| LoadNodeArray | ? | ? | ? | ? |
+| LoadLevelGeometry | ```level``` - level mesh, ```sky``` - skybox mesh, ```pre_set``` - level pre file, ```KeepTexturesInMemory``` - optional flag  | ? | ```LoadLevelGeometry { level = <lev_bsp> Sky = <lev_sky> }``` | A wrapper for RequestLoad function, loads BSP meshes of the level/skybox. On consoles if pre_set param is given, it loads pre file and takes bsp from there. |
+| LoadNodeArray | ```string``` | ? | ```LoadNodeArray <lev_qb>``` | Loads node array from given QB file. Wraps ```LoadQB``` and ```ParseNodeArray``` functions. |
 | ReLoadNodeArray | ? | ? | ? | ? |
 | ParseNodeArray | ? | ? | ? | ? |
 | SetRenderModeCPU | ? | ? | ? | ? |
